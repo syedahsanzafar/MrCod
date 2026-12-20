@@ -1,4 +1,3459 @@
 {
+  "inventory": [
+    {
+      "id": 1,
+      "name": "Jalapeno Burger",
+      "category": "burgers",
+      "price": 549,
+      "costPrice": 330,
+      "stock": 50,
+      "image": "assets/menu/burger_jalapeno.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Jalapeno Burger (Combo)",
+      "category": "burgers",
+      "price": 849,
+      "costPrice": 500,
+      "stock": 50,
+      "image": "assets/menu/burger_jalapeno.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Crispy Burger",
+      "category": "burgers",
+      "price": 549,
+      "costPrice": 330,
+      "stock": 50,
+      "image": "assets/menu/burger_crispy.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Crispy Burger (Combo)",
+      "category": "burgers",
+      "price": 849,
+      "costPrice": 500,
+      "stock": 50,
+      "image": "assets/menu/burger_crispy.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Bazuka Burger",
+      "category": "burgers",
+      "price": 549,
+      "costPrice": 330,
+      "stock": 50,
+      "image": "assets/menu/burger_bazuka.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Bazuka Burger (Combo)",
+      "category": "burgers",
+      "price": 899,
+      "costPrice": 530,
+      "stock": 50,
+      "image": "assets/menu/burger_bazuka.jpg"
+    },
+    {
+      "id": 7,
+      "name": "Zigzag Burger",
+      "category": "burgers",
+      "price": 549,
+      "costPrice": 330,
+      "stock": 50,
+      "image": "assets/menu/burger_zigzag.jpg"
+    },
+    {
+      "id": 8,
+      "name": "Zigzag Burger (Combo)",
+      "category": "burgers",
+      "price": 799,
+      "costPrice": 470,
+      "stock": 50,
+      "image": "assets/menu/burger_zigzag.jpg"
+    },
+    {
+      "id": 9,
+      "name": "Kraken Burger",
+      "category": "burgers",
+      "price": 899,
+      "costPrice": 540,
+      "stock": 50,
+      "image": "assets/menu/burger_kraken.jpg"
+    },
+    {
+      "id": 10,
+      "name": "Kraken Burger (Combo)",
+      "category": "burgers",
+      "price": 1149,
+      "costPrice": 680,
+      "stock": 50,
+      "image": "assets/menu/burger_kraken.jpg"
+    },
+    {
+      "id": 11,
+      "name": "Fish Burger",
+      "category": "burgers",
+      "price": 599,
+      "costPrice": 360,
+      "stock": 50,
+      "image": "assets/menu/burger_fish.jpg"
+    },
+    {
+      "id": 12,
+      "name": "Fish Burger (Combo)",
+      "category": "burgers",
+      "price": 849,
+      "costPrice": 500,
+      "stock": 50,
+      "image": "assets/menu/burger_fish.jpg"
+    },
+    {
+      "id": 13,
+      "name": "1 Piece Fish",
+      "category": "fish",
+      "price": 599,
+      "costPrice": 360,
+      "stock": 50,
+      "image": "assets/menu/fish_1pc.jpg"
+    },
+    {
+      "id": 14,
+      "name": "3 Piece Fish",
+      "category": "fish",
+      "price": 1649,
+      "costPrice": 990,
+      "stock": 50,
+      "image": "assets/menu/fish_3pc.jpg"
+    },
+    {
+      "id": 15,
+      "name": "5 Piece Fish",
+      "category": "fish",
+      "price": 2699,
+      "costPrice": 1600,
+      "stock": 50,
+      "image": "assets/menu/fish_5pc.jpg"
+    },
+    {
+      "id": 16,
+      "name": "Finger Fish",
+      "category": "fish",
+      "price": 699,
+      "costPrice": 420,
+      "stock": 50,
+      "image": "assets/menu/finger_fish.jpg"
+    },
+    {
+      "id": 17,
+      "name": "Finger Fish Meal",
+      "category": "fish",
+      "price": 949,
+      "costPrice": 570,
+      "stock": 50,
+      "image": "assets/menu/fish_meal.jpg"
+    },
+    {
+      "id": 18,
+      "name": "Chicken Tikka Pizza (Small)",
+      "category": "pizza",
+      "price": 569,
+      "costPrice": 340,
+      "stock": 50,
+      "image": "assets/menu/pizza_tikka.jpg"
+    },
+    {
+      "id": 19,
+      "name": "Chicken Tikka Pizza (Medium)",
+      "category": "pizza",
+      "price": 1299,
+      "costPrice": 780,
+      "stock": 50,
+      "image": "assets/menu/pizza_tikka.jpg"
+    },
+    {
+      "id": 20,
+      "name": "Chicken Tikka Pizza (Large)",
+      "category": "pizza",
+      "price": 1649,
+      "costPrice": 990,
+      "stock": 50,
+      "image": "assets/menu/pizza_tikka.jpg"
+    },
+    {
+      "id": 21,
+      "name": "Chicken Fajita Pizza (Small)",
+      "category": "pizza",
+      "price": 569,
+      "costPrice": 340,
+      "stock": 50,
+      "image": "assets/menu/pizza_fajita.jpg"
+    },
+    {
+      "id": 22,
+      "name": "Chicken Fajita Pizza (Medium)",
+      "category": "pizza",
+      "price": 1299,
+      "costPrice": 780,
+      "stock": 50,
+      "image": "assets/menu/pizza_fajita.jpg"
+    },
+    {
+      "id": 23,
+      "name": "Chicken Fajita Pizza (Large)",
+      "category": "pizza",
+      "price": 1649,
+      "costPrice": 990,
+      "stock": 50,
+      "image": "assets/menu/pizza_fajita.jpg"
+    },
+    {
+      "id": 24,
+      "name": "Chicken Mexicana Pizza (Small)",
+      "category": "pizza",
+      "price": 569,
+      "costPrice": 340,
+      "stock": 50,
+      "image": "assets/menu/pizza_mexicana.jpg"
+    },
+    {
+      "id": 25,
+      "name": "Chicken Mexicana Pizza (Medium)",
+      "category": "pizza",
+      "price": 1299,
+      "costPrice": 780,
+      "stock": 50,
+      "image": "assets/menu/pizza_mexicana.jpg"
+    },
+    {
+      "id": 26,
+      "name": "Chicken Mexicana Pizza (Large)",
+      "category": "pizza",
+      "price": 1649,
+      "costPrice": 990,
+      "stock": 50,
+      "image": "assets/menu/pizza_mexicana.jpg"
+    },
+    {
+      "id": 27,
+      "name": "Mexicana Sicilian Pizza (Small)",
+      "category": "pizza",
+      "price": 569,
+      "costPrice": 340,
+      "stock": 50,
+      "image": "assets/menu/pizza_sicilian.jpg"
+    },
+    {
+      "id": 28,
+      "name": "Mexicana Sicilian Pizza (Medium)",
+      "category": "pizza",
+      "price": 1299,
+      "costPrice": 780,
+      "stock": 50,
+      "image": "assets/menu/pizza_sicilian.jpg"
+    },
+    {
+      "id": 29,
+      "name": "Mexicana Sicilian Pizza (Large)",
+      "category": "pizza",
+      "price": 1649,
+      "costPrice": 990,
+      "stock": 50,
+      "image": "assets/menu/pizza_sicilian.jpg"
+    },
+    {
+      "id": 30,
+      "name": "Chicken Pepperoni Pizza (Small)",
+      "category": "pizza",
+      "price": 569,
+      "costPrice": 340,
+      "stock": 50,
+      "image": "assets/menu/pizza_pepperoni.jpg"
+    },
+    {
+      "id": 31,
+      "name": "Chicken Pepperoni Pizza (Medium)",
+      "category": "pizza",
+      "price": 1299,
+      "costPrice": 780,
+      "stock": 50,
+      "image": "assets/menu/pizza_pepperoni.jpg"
+    },
+    {
+      "id": 32,
+      "name": "Chicken Pepperoni Pizza (Large)",
+      "category": "pizza",
+      "price": 1649,
+      "costPrice": 990,
+      "stock": 50,
+      "image": "assets/menu/pizza_pepperoni.jpg"
+    },
+    {
+      "id": 33,
+      "name": "Supremo Pizza (Small)",
+      "category": "pizza",
+      "price": 569,
+      "costPrice": 340,
+      "stock": 50,
+      "image": "assets/menu/pizza_supremo.jpg"
+    },
+    {
+      "id": 34,
+      "name": "Supremo Pizza (Medium)",
+      "category": "pizza",
+      "price": 1299,
+      "costPrice": 780,
+      "stock": 50,
+      "image": "assets/menu/pizza_supremo.jpg"
+    },
+    {
+      "id": 35,
+      "name": "Supremo Pizza (Large)",
+      "category": "pizza",
+      "price": 1649,
+      "costPrice": 990,
+      "stock": 50,
+      "image": "assets/menu/pizza_supremo.jpg"
+    },
+    {
+      "id": 36,
+      "name": "Margherita DOP Pizza (Small)",
+      "category": "pizza",
+      "price": 569,
+      "costPrice": 340,
+      "stock": 50,
+      "image": "assets/menu/pizza_margherita.jpg"
+    },
+    {
+      "id": 37,
+      "name": "Margherita DOP Pizza (Medium)",
+      "category": "pizza",
+      "price": 1299,
+      "costPrice": 780,
+      "stock": 50,
+      "image": "assets/menu/pizza_margherita.jpg"
+    },
+    {
+      "id": 38,
+      "name": "Margherita DOP Pizza (Large)",
+      "category": "pizza",
+      "price": 1649,
+      "costPrice": 990,
+      "stock": 50,
+      "image": "assets/menu/pizza_margherita.jpg"
+    },
+    {
+      "id": 39,
+      "name": "Fish Pizza (Small)",
+      "category": "pizza",
+      "price": 699,
+      "costPrice": 420,
+      "stock": 50,
+      "image": "assets/menu/pizza_fish.jpg"
+    },
+    {
+      "id": 40,
+      "name": "Fish Pizza (Medium)",
+      "category": "pizza",
+      "price": 1399,
+      "costPrice": 840,
+      "stock": 50,
+      "image": "assets/menu/pizza_fish.jpg"
+    },
+    {
+      "id": 41,
+      "name": "Fish Pizza (Large)",
+      "category": "pizza",
+      "price": 1799,
+      "costPrice": 1080,
+      "stock": 50,
+      "image": "assets/menu/pizza_fish.jpg"
+    },
+    {
+      "id": 42,
+      "name": "Crown Special Pizza (Medium)",
+      "category": "pizza",
+      "price": 1399,
+      "costPrice": 840,
+      "stock": 50,
+      "image": "assets/menu/pizza_crown.jpg"
+    },
+    {
+      "id": 43,
+      "name": "Crown Special Pizza (Large)",
+      "category": "pizza",
+      "price": 1799,
+      "costPrice": 1080,
+      "stock": 50,
+      "image": "assets/menu/pizza_crown.jpg"
+    },
+    {
+      "id": 44,
+      "name": "1 Chicken Piece",
+      "category": "chicken",
+      "price": 349,
+      "costPrice": 200,
+      "stock": 50,
+      "image": "assets/menu/chicken_1pc.jpg"
+    },
+    {
+      "id": 45,
+      "name": "2 Chicken Pieces Combo",
+      "category": "chicken",
+      "price": 799,
+      "costPrice": 480,
+      "stock": 50,
+      "image": "assets/menu/chicken_combo.jpg"
+    },
+    {
+      "id": 46,
+      "name": "9 Chicken Pieces",
+      "category": "chicken",
+      "price": 1999,
+      "costPrice": 1200,
+      "stock": 50,
+      "image": "assets/menu/chicken_9pc.jpg"
+    },
+    {
+      "id": 47,
+      "name": "6 Chicken Nuggets",
+      "category": "chicken",
+      "price": 549,
+      "costPrice": 320,
+      "stock": 50,
+      "image": "assets/menu/chicken_nuggets.jpg"
+    },
+    {
+      "id": 48,
+      "name": "9 Chicken Nuggets",
+      "category": "chicken",
+      "price": 649,
+      "costPrice": 380,
+      "stock": 50,
+      "image": "assets/menu/chicken_nuggets.jpg"
+    },
+    {
+      "id": 49,
+      "name": "6 Chicken Wings",
+      "category": "chicken",
+      "price": 549,
+      "costPrice": 320,
+      "stock": 50,
+      "image": "assets/menu/chicken_wings.jpg"
+    },
+    {
+      "id": 50,
+      "name": "12 Chicken Wings",
+      "category": "chicken",
+      "price": 999,
+      "costPrice": 600,
+      "stock": 50,
+      "image": "assets/menu/chicken_wings.jpg"
+    },
+    {
+      "id": 51,
+      "name": "10 Crispy Chicken Bites",
+      "category": "chicken",
+      "price": 549,
+      "costPrice": 320,
+      "stock": 50,
+      "image": "assets/menu/chicken_bites.jpg"
+    },
+    {
+      "id": 52,
+      "name": "Crispy Bites Combo",
+      "category": "chicken",
+      "price": 799,
+      "costPrice": 480,
+      "stock": 50,
+      "image": "assets/menu/chicken_bites.jpg"
+    },
+    {
+      "id": 53,
+      "name": "3 Chicken Strips",
+      "category": "chicken",
+      "price": 549,
+      "costPrice": 320,
+      "stock": 50,
+      "image": "assets/menu/chicken_strips.jpg"
+    },
+    {
+      "id": 54,
+      "name": "Chicken Shawarma",
+      "category": "chicken",
+      "price": 449,
+      "costPrice": 260,
+      "stock": 50,
+      "image": "assets/menu/chicken_shawarma.jpg"
+    },
+    {
+      "id": 55,
+      "name": "Chicken Shawarma Meal",
+      "category": "chicken",
+      "price": 699,
+      "costPrice": 420,
+      "stock": 50,
+      "image": "assets/menu/chicken_shawarma.jpg"
+    },
+    {
+      "id": 56,
+      "name": "Regular Fries",
+      "category": "sides",
+      "price": 250,
+      "costPrice": 130,
+      "stock": 100,
+      "image": "assets/menu/fries_reg.jpg"
+    },
+    {
+      "id": 57,
+      "name": "Large Fries",
+      "category": "sides",
+      "price": 449,
+      "costPrice": 220,
+      "stock": 100,
+      "image": "assets/menu/fries_large.jpg"
+    },
+    {
+      "id": 58,
+      "name": "Mayo Fries",
+      "category": "sides",
+      "price": 499,
+      "costPrice": 250,
+      "stock": 100,
+      "image": "assets/menu/fries_mayo.jpg"
+    },
+    {
+      "id": 59,
+      "name": "Tartar Dip",
+      "category": "sides",
+      "price": 250,
+      "costPrice": 120,
+      "stock": 100,
+      "image": "assets/menu/dip_tartar.jpg"
+    },
+    {
+      "id": 60,
+      "name": "Garlic Dip",
+      "category": "sides",
+      "price": 449,
+      "costPrice": 200,
+      "stock": 100,
+      "image": "assets/menu/dip_garlic.jpg"
+    },
+    {
+      "id": 61,
+      "name": "Garlic Mayo Dip",
+      "category": "sides",
+      "price": 499,
+      "costPrice": 230,
+      "stock": 100,
+      "image": "assets/menu/dip_garlic_mayo.jpg"
+    },
+    {
+      "id": 62,
+      "name": "Loaded Fries (Small)",
+      "category": "sides",
+      "price": 599,
+      "costPrice": 350,
+      "stock": 50,
+      "image": "assets/menu/loaded_fries.jpg"
+    },
+    {
+      "id": 63,
+      "name": "Loaded Fries (Medium)",
+      "category": "sides",
+      "price": 1199,
+      "costPrice": 700,
+      "stock": 50,
+      "image": "assets/menu/loaded_fries.jpg"
+    },
+    {
+      "id": 64,
+      "name": "Loaded Fries (Large)",
+      "category": "sides",
+      "price": 1499,
+      "costPrice": 900,
+      "stock": 50,
+      "image": "assets/menu/loaded_fries.jpg"
+    },
+    {
+      "id": 65,
+      "name": "Behari Roll with Dip",
+      "category": "sides",
+      "price": 599,
+      "costPrice": 350,
+      "stock": 50,
+      "image": "assets/menu/behari_roll.jpg"
+    },
+    {
+      "id": 66,
+      "name": "Behari Platter",
+      "category": "sides",
+      "price": 1199,
+      "costPrice": 700,
+      "stock": 50,
+      "image": "assets/menu/behari_platter.jpg"
+    },
+    {
+      "id": 67,
+      "name": "Budget Deal 1 - Shawarma + Drink",
+      "category": "deals",
+      "price": 599,
+      "costPrice": 350,
+      "stock": 50,
+      "image": "assets/menu/chicken_shawarma.jpg",
+      "description": "1 Chicken or Fish Shawarma, 1 Reg. Drink"
+    },
+    {
+      "id": 68,
+      "name": "Budget Deal 2 - Chicken Bites + Drink",
+      "category": "deals",
+      "price": 599,
+      "costPrice": 350,
+      "stock": 50,
+      "image": "assets/menu/chicken_bites.jpg",
+      "description": "10 Chicken Bites, 1 Reg. Drink"
+    },
+    {
+      "id": 69,
+      "name": "Budget Deal 3 - Hot Wings + Drink",
+      "category": "deals",
+      "price": 599,
+      "costPrice": 350,
+      "stock": 50,
+      "image": "assets/menu/chicken_wings.jpg",
+      "description": "4 Pcs. Hot Wings, 1 Reg. Drink"
+    },
+    {
+      "id": 70,
+      "name": "Kids Meal 1 - Zigzag Burger + Fries + Drink",
+      "category": "deals",
+      "price": 699,
+      "costPrice": 420,
+      "stock": 50,
+      "image": "assets/menu/kids_meal_1.jpg",
+      "description": "1 Chicken Zigzag Burger, 1 Fries, 1 Reg. Drink"
+    },
+    {
+      "id": 71,
+      "name": "Kids Meal 2 - Chicken Piece + Fries + Drink",
+      "category": "deals",
+      "price": 599,
+      "costPrice": 350,
+      "stock": 50,
+      "image": "assets/menu/kids_meal_2.jpg",
+      "description": "1 Chicken Piece, 1 Fries, 1 Reg. Drink"
+    },
+    {
+      "id": 72,
+      "name": "Kids Meal 3 - Nuggets + Fries + Drink",
+      "category": "deals",
+      "price": 599,
+      "costPrice": 350,
+      "stock": 50,
+      "image": "assets/menu/kids_meal_3.jpg",
+      "description": "4 Pcs Chicken Nuggets, 1 Fries, 1 Reg Drink"
+    },
+    {
+      "id": 73,
+      "name": "Exclusive Deal 1 - Medium + Small Pizza",
+      "category": "deals",
+      "price": 1799,
+      "costPrice": 1100,
+      "stock": 30,
+      "image": "assets/menu/pizza_supremo.jpg",
+      "description": "1 Medium Pizza, 1 Small Pizza"
+    },
+    {
+      "id": 81,
+      "name": "Exclusive Deal 2 - Pizza Fries + 2 Drinks",
+      "category": "deals",
+      "price": 949,
+      "costPrice": 580,
+      "stock": 30,
+      "image": "assets/menu/fries_dips.jpg",
+      "description": "Pizza Fries, 2 Reg Drinks"
+    },
+    {
+      "id": 82,
+      "name": "Exclusive Deal 3 - 3 Zigzag + 1Ltr Drink",
+      "category": "deals",
+      "price": 1699,
+      "costPrice": 1050,
+      "stock": 30,
+      "image": "assets/menu/burger_zigzag.jpg",
+      "description": "3 Zigzag Burgers, 1 Ltr Drink"
+    },
+    {
+      "id": 83,
+      "name": "Exclusive Deal 4 - Fish + Zigzag + Fries",
+      "category": "deals",
+      "price": 1399,
+      "costPrice": 870,
+      "stock": 30,
+      "image": "assets/menu/burger_fish.jpg",
+      "description": "1 Fish Burger, 1 Zigzag Burger, 1 Reg Fries"
+    },
+    {
+      "id": 84,
+      "name": "Exclusive Deal 5 - 2 Shawarma + 2 Fries + 2 Drinks",
+      "category": "deals",
+      "price": 1599,
+      "costPrice": 980,
+      "stock": 30,
+      "image": "assets/menu/chicken_shawarma.jpg",
+      "description": "1 Chicken Shawarma, 1 Fish Shawarma, 2 Reg Fries, 2 Reg Drinks"
+    },
+    {
+      "id": 85,
+      "name": "Crispy Duo - 2x Zigzag + 500ml Drink",
+      "category": "deals",
+      "price": 1050,
+      "costPrice": 650,
+      "stock": 30,
+      "image": "assets/menu/burger_crispy.jpg",
+      "description": "2x Chicken Zigzag Burger, 500ml Drink"
+    },
+    {
+      "id": 86,
+      "name": "Two Cheesy - Small + Large Pizza + 1.5Ltr",
+      "category": "deals",
+      "price": 2499,
+      "costPrice": 1550,
+      "stock": 30,
+      "image": "assets/menu/pizza_supremo.jpg",
+      "description": "1x Small Pizza, 1x Large Pizza, 1.5 Ltr Drink"
+    },
+    {
+      "id": 87,
+      "name": "Student Deal 1 - Pizza + Garlic Bread + Drink",
+      "category": "deals",
+      "price": 799,
+      "costPrice": 490,
+      "stock": 30,
+      "image": "assets/menu/pizza_margherita.jpg",
+      "description": "1 Small Pizza, 2 Pcs Garlic Bread, 1 Regular Drink (Valid till 6 PM)"
+    },
+    {
+      "id": 88,
+      "name": "Student Deal 2 - 2 Zigzag + Fries + 2 Drinks",
+      "category": "deals",
+      "price": 1199,
+      "costPrice": 740,
+      "stock": 30,
+      "image": "assets/menu/burger_zigzag.jpg",
+      "description": "2 Chicken Zigzag, 1 Regular Fries, 2 Drinks (Valid till 6 PM)"
+    },
+    {
+      "id": 89,
+      "name": "Regular Deal 1 - Fish N Chips (1pc)",
+      "category": "deals",
+      "price": 899,
+      "costPrice": 550,
+      "stock": 50,
+      "image": "assets/menu/fish_meal.jpg",
+      "description": "1 Fish Fillet, 1 Regular Fries, 1 Regular Drink, 1 Tartar Sauce"
+    },
+    {
+      "id": 90,
+      "name": "Regular Deal 2 - Fish N Chips (2pc)",
+      "category": "deals",
+      "price": 1099,
+      "costPrice": 680,
+      "stock": 50,
+      "image": "assets/menu/fish_meal.jpg",
+      "description": "2 Fish Fillet, 1 Regular Fries, 1 Regular Drink, 1 Tartar Sauce"
+    },
+    {
+      "id": 91,
+      "name": "Regular Deal 3 - Finger Fish + Fries + Drink",
+      "category": "deals",
+      "price": 899,
+      "costPrice": 550,
+      "stock": 50,
+      "image": "assets/menu/finger_fish.jpg",
+      "description": "4 Finger Fish, 1 Regular Fries, 1 Regular Drink, 1 Tartar Sauce"
+    },
+    {
+      "id": 92,
+      "name": "Regular Deal 4 - Fish Zigzag + Fries + Drink",
+      "category": "deals",
+      "price": 799,
+      "costPrice": 490,
+      "stock": 50,
+      "image": "assets/menu/burger_fish.jpg",
+      "description": "1 Fish Zigzag, 1 Regular Fries, 1 Regular Drink"
+    },
+    {
+      "id": 93,
+      "name": "Regular Deal 5 - Chicken Zigzag + Fries + Drink",
+      "category": "deals",
+      "price": 699,
+      "costPrice": 420,
+      "stock": 50,
+      "image": "assets/menu/burger_zigzag.jpg",
+      "description": "1 Chicken Zigzag, 1 Regular Fries, 1 Regular Drink"
+    },
+    {
+      "id": 94,
+      "name": "Regular Deal 6 - Jalapeno Zigzag + Fries + Drink",
+      "category": "deals",
+      "price": 699,
+      "costPrice": 420,
+      "stock": 50,
+      "image": "assets/menu/burger_jalapeno.jpg",
+      "description": "1 Jalapeno Zigzag, 1 Regular Fries, 1 Regular Drink"
+    },
+    {
+      "id": 95,
+      "name": "Regular Deal 7 - Chicken Zigzag Combo",
+      "category": "deals",
+      "price": 999,
+      "costPrice": 620,
+      "stock": 50,
+      "image": "assets/menu/chicken_combo.jpg",
+      "description": "1 Chicken Zigzag, 1 Piece Chicken, 1 Regular Drink, 1 Regular Fries"
+    },
+    {
+      "id": 96,
+      "name": "Regular Deal 8 - Chicken Combo",
+      "category": "deals",
+      "price": 999,
+      "costPrice": 620,
+      "stock": 50,
+      "image": "assets/menu/chicken_combo.jpg",
+      "description": "2 Pieces Chicken, 1 Regular Drink, 1 Regular Fries"
+    },
+    {
+      "id": 97,
+      "name": "Regular Deal 9 - Chicken Grill Burger Meal",
+      "category": "deals",
+      "price": 1399,
+      "costPrice": 870,
+      "stock": 30,
+      "image": "assets/menu/burger_crispy.jpg",
+      "description": "Chicken Grill Burger, 1 Regular Fries, 1 Regular Drink"
+    },
+    {
+      "id": 98,
+      "name": "Value Box - Burger with Fish",
+      "category": "deals",
+      "price": 1299,
+      "costPrice": 800,
+      "stock": 30,
+      "image": "assets/menu/burger_fish.jpg",
+      "description": "1 Fish Fillet, 1 Zigzag (Chicken or Fish), 1 500ml Drink, 1 Regular Fries"
+    },
+    {
+      "id": 99,
+      "name": "Value Box - Burger Together",
+      "category": "deals",
+      "price": 1299,
+      "costPrice": 800,
+      "stock": 30,
+      "image": "assets/menu/burger_zigzag.jpg",
+      "description": "2 Zigzag (Chicken or Fish), 1 500ml Drink, 1 Large Fries"
+    },
+    {
+      "id": 100,
+      "name": "Value Box - Deal for Two",
+      "category": "deals",
+      "price": 2099,
+      "costPrice": 1300,
+      "stock": 30,
+      "image": "assets/menu/fish_meal.jpg",
+      "description": "2 Fish Fillet, 2 Zigzags (Chicken or Fish), 1 500ml Drink"
+    },
+    {
+      "id": 101,
+      "name": "Value Box - Fish Feast",
+      "category": "deals",
+      "price": 3499,
+      "costPrice": 2200,
+      "stock": 30,
+      "image": "assets/menu/fish_5pc.jpg",
+      "description": "5x Fish Fillet, 1 XL Fries, 1 1000ml Drink, 2 Tartar Sauce"
+    },
+    {
+      "id": 102,
+      "name": "Value Box - Mega Fish",
+      "category": "deals",
+      "price": 5999,
+      "costPrice": 3800,
+      "stock": 20,
+      "image": "assets/menu/fish_5pc.jpg",
+      "description": "8x Fish Fillet, 1 XL Fries, 1 1500ml Drink, 3 Tartar Sauce"
+    },
+    {
+      "id": 103,
+      "name": "Value Box - Fish Bucket",
+      "category": "deals",
+      "price": 6999,
+      "costPrice": 4400,
+      "stock": 20,
+      "image": "assets/menu/deal_fish_bucket.jpg",
+      "description": "10x Fish Fillet, 2 XL Fries, 1 1500ml Drink, 4 Tartar Sauce"
+    },
+    {
+      "id": 104,
+      "name": "Value Box - Family Deal Fish",
+      "category": "deals",
+      "price": 4999,
+      "costPrice": 3200,
+      "stock": 20,
+      "image": "assets/menu/deal_family_fish.jpg",
+      "description": "4 Fish Fillet, 4 Fish Zigzag, 1 1500ml Drink, 1 Large Fries, 2 Tartar Sauce"
+    },
+    {
+      "id": 105,
+      "name": "Value Box - Family Deal Chicken",
+      "category": "deals",
+      "price": 3799,
+      "costPrice": 2400,
+      "stock": 20,
+      "image": "assets/menu/deal_family_chicken.jpg",
+      "description": "4 Chicken Zigzag, 4 Chicken Pieces, 1 1500ml Drink"
+    },
+    {
+      "id": 74,
+      "name": "Coke (Can / 330ml)",
+      "category": "drinks",
+      "price": 130,
+      "costPrice": 80,
+      "stock": 200,
+      "image": "assets/menu/drink_coke.jpg"
+    },
+    {
+      "id": 75,
+      "name": "7UP (Can / 330ml)",
+      "category": "drinks",
+      "price": 130,
+      "costPrice": 80,
+      "stock": 200,
+      "image": "assets/menu/drink_sprite.jpg"
+    },
+    {
+      "id": 76,
+      "name": "Fanta (Can / 330ml)",
+      "category": "drinks",
+      "price": 130,
+      "costPrice": 80,
+      "stock": 200,
+      "image": "assets/menu/drink_fanta.jpg"
+    },
+    {
+      "id": 77,
+      "name": "Mineral Water (500ml)",
+      "category": "drinks",
+      "price": 80,
+      "costPrice": 45,
+      "stock": 200,
+      "image": "assets/menu/drink_water.jpg"
+    },
+    {
+      "id": 78,
+      "name": "Coke 1.5L",
+      "category": "drinks",
+      "price": 250,
+      "costPrice": 160,
+      "stock": 100,
+      "image": "assets/menu/drink_coke_1_5l.jpg"
+    },
+    {
+      "id": 79,
+      "name": "7UP 1.5L",
+      "category": "drinks",
+      "price": 250,
+      "costPrice": 160,
+      "stock": 100,
+      "image": "assets/menu/drink_7up_1_5l.jpg"
+    },
+    {
+      "id": 80,
+      "name": "Fanta 1.5L",
+      "category": "drinks",
+      "price": 250,
+      "costPrice": 160,
+      "stock": 100,
+      "image": "assets/menu/drink_fanta_1_5l.jpg"
+    },
+    {
+      "id": 106,
+      "name": "Water 1.5 Liter",
+      "category": "drinks",
+      "price": 150,
+      "costPrice": 0,
+      "stock": 999,
+      "image": "assets/logo.png"
+    },
+    {
+      "id": 107,
+      "name": "1.5",
+      "category": "drinks",
+      "price": 500,
+      "costPrice": 0,
+      "stock": 999,
+      "image": "assets/logo.png"
+    }
+  ],
+  "raw_inventory": [
+    {
+      "id": 1,
+      "name": "Burger Buns (Regular)",
+      "current_stock": 200,
+      "unit_of_measure": "pcs",
+      "min_stock_par": 40,
+      "cost_per_unit": 25
+    },
+    {
+      "id": 2,
+      "name": "Burger Buns (Jumbo / Sesame)",
+      "current_stock": 150,
+      "unit_of_measure": "pcs",
+      "min_stock_par": 30,
+      "cost_per_unit": 35
+    },
+    {
+      "id": 3,
+      "name": "Pizza Dough - Small (7 inch)",
+      "current_stock": 100,
+      "unit_of_measure": "pcs",
+      "min_stock_par": 25,
+      "cost_per_unit": 50
+    },
+    {
+      "id": 4,
+      "name": "Pizza Dough - Medium (10 inch)",
+      "current_stock": 120,
+      "unit_of_measure": "pcs",
+      "min_stock_par": 30,
+      "cost_per_unit": 90
+    },
+    {
+      "id": 5,
+      "name": "Pizza Dough - Large (13 inch)",
+      "current_stock": 80,
+      "unit_of_measure": "pcs",
+      "min_stock_par": 20,
+      "cost_per_unit": 130
+    },
+    {
+      "id": 6,
+      "name": "Shawarma Pita Bread",
+      "current_stock": 150,
+      "unit_of_measure": "pcs",
+      "min_stock_par": 30,
+      "cost_per_unit": 20
+    },
+    {
+      "id": 7,
+      "name": "Paratha / Puri",
+      "current_stock": 77,
+      "unit_of_measure": "pcs",
+      "min_stock_par": 20,
+      "cost_per_unit": 30
+    },
+    {
+      "id": 8,
+      "name": "Chicken Burger Fillet",
+      "current_stock": 250,
+      "unit_of_measure": "pcs",
+      "min_stock_par": 50,
+      "cost_per_unit": 120
+    },
+    {
+      "id": 9,
+      "name": "Beef Patty / Double Patty",
+      "current_stock": 100,
+      "unit_of_measure": "pcs",
+      "min_stock_par": 25,
+      "cost_per_unit": 180
+    },
+    {
+      "id": 10,
+      "name": "Fish Burger Fillet",
+      "current_stock": 120,
+      "unit_of_measure": "pcs",
+      "min_stock_par": 25,
+      "cost_per_unit": 140
+    },
+    {
+      "id": 11,
+      "name": "Battered Fish Piece",
+      "current_stock": 200,
+      "unit_of_measure": "pcs",
+      "min_stock_par": 40,
+      "cost_per_unit": 220
+    },
+    {
+      "id": 12,
+      "name": "Finger Fish Pieces",
+      "current_stock": 400,
+      "unit_of_measure": "pcs",
+      "min_stock_par": 80,
+      "cost_per_unit": 40
+    },
+    {
+      "id": 13,
+      "name": "Bone-in Chicken Piece (Fried)",
+      "current_stock": 350,
+      "unit_of_measure": "pcs",
+      "min_stock_par": 60,
+      "cost_per_unit": 110
+    },
+    {
+      "id": 14,
+      "name": "Chicken Nuggets",
+      "current_stock": 500,
+      "unit_of_measure": "pcs",
+      "min_stock_par": 100,
+      "cost_per_unit": 25
+    },
+    {
+      "id": 15,
+      "name": "Chicken Wings",
+      "current_stock": 400,
+      "unit_of_measure": "pcs",
+      "min_stock_par": 80,
+      "cost_per_unit": 35
+    },
+    {
+      "id": 16,
+      "name": "Crispy Chicken Bites",
+      "current_stock": 800,
+      "unit_of_measure": "pcs",
+      "min_stock_par": 150,
+      "cost_per_unit": 15
+    },
+    {
+      "id": 17,
+      "name": "Chicken Strips / Tenders",
+      "current_stock": 300,
+      "unit_of_measure": "pcs",
+      "min_stock_par": 60,
+      "cost_per_unit": 50
+    },
+    {
+      "id": 18,
+      "name": "Shawarma Roasted Chicken",
+      "current_stock": 9910,
+      "unit_of_measure": "g",
+      "min_stock_par": 2000,
+      "cost_per_unit": 0.8
+    },
+    {
+      "id": 19,
+      "name": "Behari Beef / Chicken Kebab",
+      "current_stock": 7600,
+      "unit_of_measure": "g",
+      "min_stock_par": 1500,
+      "cost_per_unit": 0.9
+    },
+    {
+      "id": 20,
+      "name": "Mozzarella Pizza Cheese",
+      "current_stock": 15000,
+      "unit_of_measure": "g",
+      "min_stock_par": 3000,
+      "cost_per_unit": 1.2
+    },
+    {
+      "id": 21,
+      "name": "Cheese Slices",
+      "current_stock": 298,
+      "unit_of_measure": "pcs",
+      "min_stock_par": 50,
+      "cost_per_unit": 20
+    },
+    {
+      "id": 22,
+      "name": "Pizza Sauce",
+      "current_stock": 10000,
+      "unit_of_measure": "g",
+      "min_stock_par": 2000,
+      "cost_per_unit": 0.4
+    },
+    {
+      "id": 23,
+      "name": "Chicken Tikka Pizza Topping",
+      "current_stock": 8000,
+      "unit_of_measure": "g",
+      "min_stock_par": 1500,
+      "cost_per_unit": 1
+    },
+    {
+      "id": 24,
+      "name": "Chicken Fajita Pizza Topping",
+      "current_stock": 8000,
+      "unit_of_measure": "g",
+      "min_stock_par": 1500,
+      "cost_per_unit": 1
+    },
+    {
+      "id": 25,
+      "name": "Pepperoni Slices",
+      "current_stock": 5000,
+      "unit_of_measure": "g",
+      "min_stock_par": 1000,
+      "cost_per_unit": 1.4
+    },
+    {
+      "id": 26,
+      "name": "Pizza Veggies (Onion/Capsicum/Olive)",
+      "current_stock": 8000,
+      "unit_of_measure": "g",
+      "min_stock_par": 1500,
+      "cost_per_unit": 0.3
+    },
+    {
+      "id": 27,
+      "name": "Jalapenos Pickled",
+      "current_stock": 4000,
+      "unit_of_measure": "g",
+      "min_stock_par": 800,
+      "cost_per_unit": 0.6
+    },
+    {
+      "id": 28,
+      "name": "Fish Flakes for Pizza",
+      "current_stock": 4000,
+      "unit_of_measure": "g",
+      "min_stock_par": 800,
+      "cost_per_unit": 1.1
+    },
+    {
+      "id": 29,
+      "name": "Potatoes / French Fries (Frozen)",
+      "current_stock": 24700,
+      "unit_of_measure": "g",
+      "min_stock_par": 5000,
+      "cost_per_unit": 0.35
+    },
+    {
+      "id": 30,
+      "name": "Mayo Sauce / Garlic Mayo",
+      "current_stock": 9950,
+      "unit_of_measure": "g",
+      "min_stock_par": 2000,
+      "cost_per_unit": 0.5
+    },
+    {
+      "id": 31,
+      "name": "Garlic Dip Sauce",
+      "current_stock": 5910,
+      "unit_of_measure": "g",
+      "min_stock_par": 1200,
+      "cost_per_unit": 0.6
+    },
+    {
+      "id": 32,
+      "name": "Tartar Dip Sauce",
+      "current_stock": 6000,
+      "unit_of_measure": "g",
+      "min_stock_par": 1200,
+      "cost_per_unit": 0.7
+    },
+    {
+      "id": 33,
+      "name": "Coke 330ml Can",
+      "current_stock": 200,
+      "unit_of_measure": "cans",
+      "min_stock_par": 48,
+      "cost_per_unit": 70
+    },
+    {
+      "id": 34,
+      "name": "7UP 330ml Can",
+      "current_stock": 200,
+      "unit_of_measure": "cans",
+      "min_stock_par": 48,
+      "cost_per_unit": 70
+    },
+    {
+      "id": 35,
+      "name": "Fanta 330ml Can",
+      "current_stock": 150,
+      "unit_of_measure": "cans",
+      "min_stock_par": 36,
+      "cost_per_unit": 70
+    },
+    {
+      "id": 36,
+      "name": "Mineral Water 500ml",
+      "current_stock": 250,
+      "unit_of_measure": "bottles",
+      "min_stock_par": 48,
+      "cost_per_unit": 40
+    },
+    {
+      "id": 37,
+      "name": "Coke 1.5L Bottle",
+      "current_stock": 100,
+      "unit_of_measure": "bottles",
+      "min_stock_par": 24,
+      "cost_per_unit": 150
+    },
+    {
+      "id": 38,
+      "name": "7UP 1.5L Bottle",
+      "current_stock": 100,
+      "unit_of_measure": "bottles",
+      "min_stock_par": 24,
+      "cost_per_unit": 150
+    },
+    {
+      "id": 39,
+      "name": "Fanta 1.5L Bottle",
+      "current_stock": 80,
+      "unit_of_measure": "bottles",
+      "min_stock_par": 18,
+      "cost_per_unit": 150
+    },
+    {
+      "id": 40,
+      "name": "Burger Wrap / Box",
+      "current_stock": 399,
+      "unit_of_measure": "pcs",
+      "min_stock_par": 80,
+      "cost_per_unit": 8
+    },
+    {
+      "id": 41,
+      "name": "Small Pizza Box (7 inch)",
+      "current_stock": 200,
+      "unit_of_measure": "pcs",
+      "min_stock_par": 40,
+      "cost_per_unit": 18
+    },
+    {
+      "id": 42,
+      "name": "Medium Pizza Box (10 inch)",
+      "current_stock": 250,
+      "unit_of_measure": "pcs",
+      "min_stock_par": 50,
+      "cost_per_unit": 25
+    },
+    {
+      "id": 43,
+      "name": "Large Pizza Box (13 inch)",
+      "current_stock": 200,
+      "unit_of_measure": "pcs",
+      "min_stock_par": 40,
+      "cost_per_unit": 32
+    },
+    {
+      "id": 44,
+      "name": "Fries Box / Scoop",
+      "current_stock": 349,
+      "unit_of_measure": "pcs",
+      "min_stock_par": 60,
+      "cost_per_unit": 6
+    },
+    {
+      "id": 45,
+      "name": "Family Bucket Box",
+      "current_stock": 119,
+      "unit_of_measure": "pcs",
+      "min_stock_par": 25,
+      "cost_per_unit": 45
+    }
+  ],
+  "recipes": [
+    {
+      "id": 1,
+      "product_id": 1,
+      "inventory_item_id": 1,
+      "quantity_used": 1
+    },
+    {
+      "id": 2,
+      "product_id": 1,
+      "inventory_item_id": 8,
+      "quantity_used": 1
+    },
+    {
+      "id": 3,
+      "product_id": 1,
+      "inventory_item_id": 27,
+      "quantity_used": 15
+    },
+    {
+      "id": 4,
+      "product_id": 1,
+      "inventory_item_id": 30,
+      "quantity_used": 20
+    },
+    {
+      "id": 5,
+      "product_id": 1,
+      "inventory_item_id": 40,
+      "quantity_used": 1
+    },
+    {
+      "id": 6,
+      "product_id": 2,
+      "inventory_item_id": 1,
+      "quantity_used": 1
+    },
+    {
+      "id": 7,
+      "product_id": 2,
+      "inventory_item_id": 8,
+      "quantity_used": 1
+    },
+    {
+      "id": 8,
+      "product_id": 2,
+      "inventory_item_id": 27,
+      "quantity_used": 15
+    },
+    {
+      "id": 9,
+      "product_id": 2,
+      "inventory_item_id": 30,
+      "quantity_used": 20
+    },
+    {
+      "id": 10,
+      "product_id": 2,
+      "inventory_item_id": 40,
+      "quantity_used": 1
+    },
+    {
+      "id": 11,
+      "product_id": 2,
+      "inventory_item_id": 29,
+      "quantity_used": 120
+    },
+    {
+      "id": 12,
+      "product_id": 2,
+      "inventory_item_id": 44,
+      "quantity_used": 1
+    },
+    {
+      "id": 13,
+      "product_id": 2,
+      "inventory_item_id": 33,
+      "quantity_used": 1
+    },
+    {
+      "id": 14,
+      "product_id": 3,
+      "inventory_item_id": 1,
+      "quantity_used": 1
+    },
+    {
+      "id": 15,
+      "product_id": 3,
+      "inventory_item_id": 8,
+      "quantity_used": 1
+    },
+    {
+      "id": 16,
+      "product_id": 3,
+      "inventory_item_id": 30,
+      "quantity_used": 20
+    },
+    {
+      "id": 17,
+      "product_id": 3,
+      "inventory_item_id": 40,
+      "quantity_used": 1
+    },
+    {
+      "id": 18,
+      "product_id": 4,
+      "inventory_item_id": 1,
+      "quantity_used": 1
+    },
+    {
+      "id": 19,
+      "product_id": 4,
+      "inventory_item_id": 8,
+      "quantity_used": 1
+    },
+    {
+      "id": 20,
+      "product_id": 4,
+      "inventory_item_id": 30,
+      "quantity_used": 20
+    },
+    {
+      "id": 21,
+      "product_id": 4,
+      "inventory_item_id": 40,
+      "quantity_used": 1
+    },
+    {
+      "id": 22,
+      "product_id": 4,
+      "inventory_item_id": 29,
+      "quantity_used": 120
+    },
+    {
+      "id": 23,
+      "product_id": 4,
+      "inventory_item_id": 44,
+      "quantity_used": 1
+    },
+    {
+      "id": 24,
+      "product_id": 4,
+      "inventory_item_id": 33,
+      "quantity_used": 1
+    },
+    {
+      "id": 25,
+      "product_id": 5,
+      "inventory_item_id": 2,
+      "quantity_used": 1
+    },
+    {
+      "id": 26,
+      "product_id": 5,
+      "inventory_item_id": 8,
+      "quantity_used": 2
+    },
+    {
+      "id": 27,
+      "product_id": 5,
+      "inventory_item_id": 21,
+      "quantity_used": 1
+    },
+    {
+      "id": 28,
+      "product_id": 5,
+      "inventory_item_id": 30,
+      "quantity_used": 25
+    },
+    {
+      "id": 29,
+      "product_id": 5,
+      "inventory_item_id": 40,
+      "quantity_used": 1
+    },
+    {
+      "id": 30,
+      "product_id": 6,
+      "inventory_item_id": 2,
+      "quantity_used": 1
+    },
+    {
+      "id": 31,
+      "product_id": 6,
+      "inventory_item_id": 8,
+      "quantity_used": 2
+    },
+    {
+      "id": 32,
+      "product_id": 6,
+      "inventory_item_id": 21,
+      "quantity_used": 1
+    },
+    {
+      "id": 33,
+      "product_id": 6,
+      "inventory_item_id": 30,
+      "quantity_used": 25
+    },
+    {
+      "id": 34,
+      "product_id": 6,
+      "inventory_item_id": 40,
+      "quantity_used": 1
+    },
+    {
+      "id": 35,
+      "product_id": 6,
+      "inventory_item_id": 29,
+      "quantity_used": 120
+    },
+    {
+      "id": 36,
+      "product_id": 6,
+      "inventory_item_id": 44,
+      "quantity_used": 1
+    },
+    {
+      "id": 37,
+      "product_id": 6,
+      "inventory_item_id": 33,
+      "quantity_used": 1
+    },
+    {
+      "id": 38,
+      "product_id": 7,
+      "inventory_item_id": 1,
+      "quantity_used": 1
+    },
+    {
+      "id": 39,
+      "product_id": 7,
+      "inventory_item_id": 8,
+      "quantity_used": 1
+    },
+    {
+      "id": 40,
+      "product_id": 7,
+      "inventory_item_id": 21,
+      "quantity_used": 1
+    },
+    {
+      "id": 41,
+      "product_id": 7,
+      "inventory_item_id": 30,
+      "quantity_used": 20
+    },
+    {
+      "id": 42,
+      "product_id": 7,
+      "inventory_item_id": 40,
+      "quantity_used": 1
+    },
+    {
+      "id": 43,
+      "product_id": 8,
+      "inventory_item_id": 1,
+      "quantity_used": 1
+    },
+    {
+      "id": 44,
+      "product_id": 8,
+      "inventory_item_id": 8,
+      "quantity_used": 1
+    },
+    {
+      "id": 45,
+      "product_id": 8,
+      "inventory_item_id": 21,
+      "quantity_used": 1
+    },
+    {
+      "id": 46,
+      "product_id": 8,
+      "inventory_item_id": 30,
+      "quantity_used": 20
+    },
+    {
+      "id": 47,
+      "product_id": 8,
+      "inventory_item_id": 40,
+      "quantity_used": 1
+    },
+    {
+      "id": 48,
+      "product_id": 8,
+      "inventory_item_id": 29,
+      "quantity_used": 120
+    },
+    {
+      "id": 49,
+      "product_id": 8,
+      "inventory_item_id": 44,
+      "quantity_used": 1
+    },
+    {
+      "id": 50,
+      "product_id": 8,
+      "inventory_item_id": 33,
+      "quantity_used": 1
+    },
+    {
+      "id": 51,
+      "product_id": 9,
+      "inventory_item_id": 2,
+      "quantity_used": 1
+    },
+    {
+      "id": 52,
+      "product_id": 9,
+      "inventory_item_id": 9,
+      "quantity_used": 2
+    },
+    {
+      "id": 53,
+      "product_id": 9,
+      "inventory_item_id": 21,
+      "quantity_used": 2
+    },
+    {
+      "id": 54,
+      "product_id": 9,
+      "inventory_item_id": 30,
+      "quantity_used": 30
+    },
+    {
+      "id": 55,
+      "product_id": 9,
+      "inventory_item_id": 40,
+      "quantity_used": 1
+    },
+    {
+      "id": 56,
+      "product_id": 10,
+      "inventory_item_id": 2,
+      "quantity_used": 1
+    },
+    {
+      "id": 57,
+      "product_id": 10,
+      "inventory_item_id": 9,
+      "quantity_used": 2
+    },
+    {
+      "id": 58,
+      "product_id": 10,
+      "inventory_item_id": 21,
+      "quantity_used": 2
+    },
+    {
+      "id": 59,
+      "product_id": 10,
+      "inventory_item_id": 30,
+      "quantity_used": 30
+    },
+    {
+      "id": 60,
+      "product_id": 10,
+      "inventory_item_id": 40,
+      "quantity_used": 1
+    },
+    {
+      "id": 61,
+      "product_id": 10,
+      "inventory_item_id": 29,
+      "quantity_used": 120
+    },
+    {
+      "id": 62,
+      "product_id": 10,
+      "inventory_item_id": 44,
+      "quantity_used": 1
+    },
+    {
+      "id": 63,
+      "product_id": 10,
+      "inventory_item_id": 33,
+      "quantity_used": 1
+    },
+    {
+      "id": 64,
+      "product_id": 11,
+      "inventory_item_id": 1,
+      "quantity_used": 1
+    },
+    {
+      "id": 65,
+      "product_id": 11,
+      "inventory_item_id": 10,
+      "quantity_used": 1
+    },
+    {
+      "id": 66,
+      "product_id": 11,
+      "inventory_item_id": 32,
+      "quantity_used": 25
+    },
+    {
+      "id": 67,
+      "product_id": 11,
+      "inventory_item_id": 40,
+      "quantity_used": 1
+    },
+    {
+      "id": 68,
+      "product_id": 12,
+      "inventory_item_id": 1,
+      "quantity_used": 1
+    },
+    {
+      "id": 69,
+      "product_id": 12,
+      "inventory_item_id": 10,
+      "quantity_used": 1
+    },
+    {
+      "id": 70,
+      "product_id": 12,
+      "inventory_item_id": 32,
+      "quantity_used": 25
+    },
+    {
+      "id": 71,
+      "product_id": 12,
+      "inventory_item_id": 40,
+      "quantity_used": 1
+    },
+    {
+      "id": 72,
+      "product_id": 12,
+      "inventory_item_id": 29,
+      "quantity_used": 120
+    },
+    {
+      "id": 73,
+      "product_id": 12,
+      "inventory_item_id": 44,
+      "quantity_used": 1
+    },
+    {
+      "id": 74,
+      "product_id": 12,
+      "inventory_item_id": 33,
+      "quantity_used": 1
+    },
+    {
+      "id": 75,
+      "product_id": 13,
+      "inventory_item_id": 11,
+      "quantity_used": 1
+    },
+    {
+      "id": 76,
+      "product_id": 13,
+      "inventory_item_id": 32,
+      "quantity_used": 25
+    },
+    {
+      "id": 77,
+      "product_id": 13,
+      "inventory_item_id": 40,
+      "quantity_used": 1
+    },
+    {
+      "id": 78,
+      "product_id": 14,
+      "inventory_item_id": 11,
+      "quantity_used": 3
+    },
+    {
+      "id": 79,
+      "product_id": 14,
+      "inventory_item_id": 32,
+      "quantity_used": 50
+    },
+    {
+      "id": 80,
+      "product_id": 14,
+      "inventory_item_id": 45,
+      "quantity_used": 1
+    },
+    {
+      "id": 81,
+      "product_id": 15,
+      "inventory_item_id": 11,
+      "quantity_used": 5
+    },
+    {
+      "id": 82,
+      "product_id": 15,
+      "inventory_item_id": 32,
+      "quantity_used": 75
+    },
+    {
+      "id": 83,
+      "product_id": 15,
+      "inventory_item_id": 45,
+      "quantity_used": 1
+    },
+    {
+      "id": 84,
+      "product_id": 16,
+      "inventory_item_id": 12,
+      "quantity_used": 6
+    },
+    {
+      "id": 85,
+      "product_id": 16,
+      "inventory_item_id": 32,
+      "quantity_used": 30
+    },
+    {
+      "id": 86,
+      "product_id": 16,
+      "inventory_item_id": 44,
+      "quantity_used": 1
+    },
+    {
+      "id": 87,
+      "product_id": 17,
+      "inventory_item_id": 12,
+      "quantity_used": 6
+    },
+    {
+      "id": 88,
+      "product_id": 17,
+      "inventory_item_id": 29,
+      "quantity_used": 120
+    },
+    {
+      "id": 89,
+      "product_id": 17,
+      "inventory_item_id": 44,
+      "quantity_used": 1
+    },
+    {
+      "id": 90,
+      "product_id": 17,
+      "inventory_item_id": 32,
+      "quantity_used": 30
+    },
+    {
+      "id": 91,
+      "product_id": 17,
+      "inventory_item_id": 33,
+      "quantity_used": 1
+    },
+    {
+      "id": 92,
+      "product_id": 18,
+      "inventory_item_id": 3,
+      "quantity_used": 1
+    },
+    {
+      "id": 93,
+      "product_id": 18,
+      "inventory_item_id": 22,
+      "quantity_used": 40
+    },
+    {
+      "id": 94,
+      "product_id": 18,
+      "inventory_item_id": 20,
+      "quantity_used": 80
+    },
+    {
+      "id": 95,
+      "product_id": 18,
+      "inventory_item_id": 23,
+      "quantity_used": 60
+    },
+    {
+      "id": 96,
+      "product_id": 18,
+      "inventory_item_id": 41,
+      "quantity_used": 1
+    },
+    {
+      "id": 97,
+      "product_id": 19,
+      "inventory_item_id": 4,
+      "quantity_used": 1
+    },
+    {
+      "id": 98,
+      "product_id": 19,
+      "inventory_item_id": 22,
+      "quantity_used": 70
+    },
+    {
+      "id": 99,
+      "product_id": 19,
+      "inventory_item_id": 20,
+      "quantity_used": 150
+    },
+    {
+      "id": 100,
+      "product_id": 19,
+      "inventory_item_id": 23,
+      "quantity_used": 110
+    },
+    {
+      "id": 101,
+      "product_id": 19,
+      "inventory_item_id": 42,
+      "quantity_used": 1
+    },
+    {
+      "id": 102,
+      "product_id": 20,
+      "inventory_item_id": 5,
+      "quantity_used": 1
+    },
+    {
+      "id": 103,
+      "product_id": 20,
+      "inventory_item_id": 22,
+      "quantity_used": 100
+    },
+    {
+      "id": 104,
+      "product_id": 20,
+      "inventory_item_id": 20,
+      "quantity_used": 220
+    },
+    {
+      "id": 105,
+      "product_id": 20,
+      "inventory_item_id": 23,
+      "quantity_used": 160
+    },
+    {
+      "id": 106,
+      "product_id": 20,
+      "inventory_item_id": 43,
+      "quantity_used": 1
+    },
+    {
+      "id": 107,
+      "product_id": 21,
+      "inventory_item_id": 3,
+      "quantity_used": 1
+    },
+    {
+      "id": 108,
+      "product_id": 21,
+      "inventory_item_id": 22,
+      "quantity_used": 40
+    },
+    {
+      "id": 109,
+      "product_id": 21,
+      "inventory_item_id": 20,
+      "quantity_used": 80
+    },
+    {
+      "id": 110,
+      "product_id": 21,
+      "inventory_item_id": 24,
+      "quantity_used": 60
+    },
+    {
+      "id": 111,
+      "product_id": 21,
+      "inventory_item_id": 41,
+      "quantity_used": 1
+    },
+    {
+      "id": 112,
+      "product_id": 22,
+      "inventory_item_id": 4,
+      "quantity_used": 1
+    },
+    {
+      "id": 113,
+      "product_id": 22,
+      "inventory_item_id": 22,
+      "quantity_used": 70
+    },
+    {
+      "id": 114,
+      "product_id": 22,
+      "inventory_item_id": 20,
+      "quantity_used": 150
+    },
+    {
+      "id": 115,
+      "product_id": 22,
+      "inventory_item_id": 24,
+      "quantity_used": 110
+    },
+    {
+      "id": 116,
+      "product_id": 22,
+      "inventory_item_id": 42,
+      "quantity_used": 1
+    },
+    {
+      "id": 117,
+      "product_id": 23,
+      "inventory_item_id": 5,
+      "quantity_used": 1
+    },
+    {
+      "id": 118,
+      "product_id": 23,
+      "inventory_item_id": 22,
+      "quantity_used": 100
+    },
+    {
+      "id": 119,
+      "product_id": 23,
+      "inventory_item_id": 20,
+      "quantity_used": 220
+    },
+    {
+      "id": 120,
+      "product_id": 23,
+      "inventory_item_id": 24,
+      "quantity_used": 160
+    },
+    {
+      "id": 121,
+      "product_id": 23,
+      "inventory_item_id": 43,
+      "quantity_used": 1
+    },
+    {
+      "id": 122,
+      "product_id": 24,
+      "inventory_item_id": 3,
+      "quantity_used": 1
+    },
+    {
+      "id": 123,
+      "product_id": 24,
+      "inventory_item_id": 22,
+      "quantity_used": 40
+    },
+    {
+      "id": 124,
+      "product_id": 24,
+      "inventory_item_id": 20,
+      "quantity_used": 80
+    },
+    {
+      "id": 125,
+      "product_id": 24,
+      "inventory_item_id": 24,
+      "quantity_used": 60
+    },
+    {
+      "id": 126,
+      "product_id": 24,
+      "inventory_item_id": 41,
+      "quantity_used": 1
+    },
+    {
+      "id": 127,
+      "product_id": 24,
+      "inventory_item_id": 27,
+      "quantity_used": 15
+    },
+    {
+      "id": 128,
+      "product_id": 25,
+      "inventory_item_id": 4,
+      "quantity_used": 1
+    },
+    {
+      "id": 129,
+      "product_id": 25,
+      "inventory_item_id": 22,
+      "quantity_used": 70
+    },
+    {
+      "id": 130,
+      "product_id": 25,
+      "inventory_item_id": 20,
+      "quantity_used": 150
+    },
+    {
+      "id": 131,
+      "product_id": 25,
+      "inventory_item_id": 24,
+      "quantity_used": 110
+    },
+    {
+      "id": 132,
+      "product_id": 25,
+      "inventory_item_id": 42,
+      "quantity_used": 1
+    },
+    {
+      "id": 133,
+      "product_id": 25,
+      "inventory_item_id": 27,
+      "quantity_used": 25
+    },
+    {
+      "id": 134,
+      "product_id": 26,
+      "inventory_item_id": 5,
+      "quantity_used": 1
+    },
+    {
+      "id": 135,
+      "product_id": 26,
+      "inventory_item_id": 22,
+      "quantity_used": 100
+    },
+    {
+      "id": 136,
+      "product_id": 26,
+      "inventory_item_id": 20,
+      "quantity_used": 220
+    },
+    {
+      "id": 137,
+      "product_id": 26,
+      "inventory_item_id": 24,
+      "quantity_used": 160
+    },
+    {
+      "id": 138,
+      "product_id": 26,
+      "inventory_item_id": 43,
+      "quantity_used": 1
+    },
+    {
+      "id": 139,
+      "product_id": 26,
+      "inventory_item_id": 27,
+      "quantity_used": 35
+    },
+    {
+      "id": 140,
+      "product_id": 27,
+      "inventory_item_id": 3,
+      "quantity_used": 1
+    },
+    {
+      "id": 141,
+      "product_id": 27,
+      "inventory_item_id": 22,
+      "quantity_used": 40
+    },
+    {
+      "id": 142,
+      "product_id": 27,
+      "inventory_item_id": 20,
+      "quantity_used": 80
+    },
+    {
+      "id": 143,
+      "product_id": 27,
+      "inventory_item_id": 24,
+      "quantity_used": 60
+    },
+    {
+      "id": 144,
+      "product_id": 27,
+      "inventory_item_id": 41,
+      "quantity_used": 1
+    },
+    {
+      "id": 145,
+      "product_id": 27,
+      "inventory_item_id": 26,
+      "quantity_used": 20
+    },
+    {
+      "id": 146,
+      "product_id": 28,
+      "inventory_item_id": 4,
+      "quantity_used": 1
+    },
+    {
+      "id": 147,
+      "product_id": 28,
+      "inventory_item_id": 22,
+      "quantity_used": 70
+    },
+    {
+      "id": 148,
+      "product_id": 28,
+      "inventory_item_id": 20,
+      "quantity_used": 150
+    },
+    {
+      "id": 149,
+      "product_id": 28,
+      "inventory_item_id": 24,
+      "quantity_used": 110
+    },
+    {
+      "id": 150,
+      "product_id": 28,
+      "inventory_item_id": 42,
+      "quantity_used": 1
+    },
+    {
+      "id": 151,
+      "product_id": 28,
+      "inventory_item_id": 26,
+      "quantity_used": 35
+    },
+    {
+      "id": 152,
+      "product_id": 29,
+      "inventory_item_id": 5,
+      "quantity_used": 1
+    },
+    {
+      "id": 153,
+      "product_id": 29,
+      "inventory_item_id": 22,
+      "quantity_used": 100
+    },
+    {
+      "id": 154,
+      "product_id": 29,
+      "inventory_item_id": 20,
+      "quantity_used": 220
+    },
+    {
+      "id": 155,
+      "product_id": 29,
+      "inventory_item_id": 24,
+      "quantity_used": 160
+    },
+    {
+      "id": 156,
+      "product_id": 29,
+      "inventory_item_id": 43,
+      "quantity_used": 1
+    },
+    {
+      "id": 157,
+      "product_id": 29,
+      "inventory_item_id": 26,
+      "quantity_used": 50
+    },
+    {
+      "id": 158,
+      "product_id": 30,
+      "inventory_item_id": 3,
+      "quantity_used": 1
+    },
+    {
+      "id": 159,
+      "product_id": 30,
+      "inventory_item_id": 22,
+      "quantity_used": 40
+    },
+    {
+      "id": 160,
+      "product_id": 30,
+      "inventory_item_id": 20,
+      "quantity_used": 80
+    },
+    {
+      "id": 161,
+      "product_id": 30,
+      "inventory_item_id": 25,
+      "quantity_used": 50
+    },
+    {
+      "id": 162,
+      "product_id": 30,
+      "inventory_item_id": 41,
+      "quantity_used": 1
+    },
+    {
+      "id": 163,
+      "product_id": 31,
+      "inventory_item_id": 4,
+      "quantity_used": 1
+    },
+    {
+      "id": 164,
+      "product_id": 31,
+      "inventory_item_id": 22,
+      "quantity_used": 70
+    },
+    {
+      "id": 165,
+      "product_id": 31,
+      "inventory_item_id": 20,
+      "quantity_used": 150
+    },
+    {
+      "id": 166,
+      "product_id": 31,
+      "inventory_item_id": 25,
+      "quantity_used": 90
+    },
+    {
+      "id": 167,
+      "product_id": 31,
+      "inventory_item_id": 42,
+      "quantity_used": 1
+    },
+    {
+      "id": 168,
+      "product_id": 32,
+      "inventory_item_id": 5,
+      "quantity_used": 1
+    },
+    {
+      "id": 169,
+      "product_id": 32,
+      "inventory_item_id": 22,
+      "quantity_used": 100
+    },
+    {
+      "id": 170,
+      "product_id": 32,
+      "inventory_item_id": 20,
+      "quantity_used": 220
+    },
+    {
+      "id": 171,
+      "product_id": 32,
+      "inventory_item_id": 25,
+      "quantity_used": 130
+    },
+    {
+      "id": 172,
+      "product_id": 32,
+      "inventory_item_id": 43,
+      "quantity_used": 1
+    },
+    {
+      "id": 173,
+      "product_id": 33,
+      "inventory_item_id": 3,
+      "quantity_used": 1
+    },
+    {
+      "id": 174,
+      "product_id": 33,
+      "inventory_item_id": 22,
+      "quantity_used": 40
+    },
+    {
+      "id": 175,
+      "product_id": 33,
+      "inventory_item_id": 20,
+      "quantity_used": 80
+    },
+    {
+      "id": 176,
+      "product_id": 33,
+      "inventory_item_id": 23,
+      "quantity_used": 40
+    },
+    {
+      "id": 177,
+      "product_id": 33,
+      "inventory_item_id": 41,
+      "quantity_used": 1
+    },
+    {
+      "id": 178,
+      "product_id": 33,
+      "inventory_item_id": 25,
+      "quantity_used": 30
+    },
+    {
+      "id": 179,
+      "product_id": 33,
+      "inventory_item_id": 26,
+      "quantity_used": 20
+    },
+    {
+      "id": 180,
+      "product_id": 34,
+      "inventory_item_id": 4,
+      "quantity_used": 1
+    },
+    {
+      "id": 181,
+      "product_id": 34,
+      "inventory_item_id": 22,
+      "quantity_used": 70
+    },
+    {
+      "id": 182,
+      "product_id": 34,
+      "inventory_item_id": 20,
+      "quantity_used": 150
+    },
+    {
+      "id": 183,
+      "product_id": 34,
+      "inventory_item_id": 23,
+      "quantity_used": 70
+    },
+    {
+      "id": 184,
+      "product_id": 34,
+      "inventory_item_id": 42,
+      "quantity_used": 1
+    },
+    {
+      "id": 185,
+      "product_id": 34,
+      "inventory_item_id": 25,
+      "quantity_used": 50
+    },
+    {
+      "id": 186,
+      "product_id": 34,
+      "inventory_item_id": 26,
+      "quantity_used": 35
+    },
+    {
+      "id": 187,
+      "product_id": 35,
+      "inventory_item_id": 5,
+      "quantity_used": 1
+    },
+    {
+      "id": 188,
+      "product_id": 35,
+      "inventory_item_id": 22,
+      "quantity_used": 100
+    },
+    {
+      "id": 189,
+      "product_id": 35,
+      "inventory_item_id": 20,
+      "quantity_used": 220
+    },
+    {
+      "id": 190,
+      "product_id": 35,
+      "inventory_item_id": 23,
+      "quantity_used": 100
+    },
+    {
+      "id": 191,
+      "product_id": 35,
+      "inventory_item_id": 43,
+      "quantity_used": 1
+    },
+    {
+      "id": 192,
+      "product_id": 35,
+      "inventory_item_id": 25,
+      "quantity_used": 70
+    },
+    {
+      "id": 193,
+      "product_id": 35,
+      "inventory_item_id": 26,
+      "quantity_used": 50
+    },
+    {
+      "id": 194,
+      "product_id": 36,
+      "inventory_item_id": 3,
+      "quantity_used": 1
+    },
+    {
+      "id": 195,
+      "product_id": 36,
+      "inventory_item_id": 22,
+      "quantity_used": 40
+    },
+    {
+      "id": 196,
+      "product_id": 36,
+      "inventory_item_id": 20,
+      "quantity_used": 80
+    },
+    {
+      "id": 197,
+      "product_id": 36,
+      "inventory_item_id": 20,
+      "quantity_used": 40
+    },
+    {
+      "id": 198,
+      "product_id": 36,
+      "inventory_item_id": 41,
+      "quantity_used": 1
+    },
+    {
+      "id": 199,
+      "product_id": 37,
+      "inventory_item_id": 4,
+      "quantity_used": 1
+    },
+    {
+      "id": 200,
+      "product_id": 37,
+      "inventory_item_id": 22,
+      "quantity_used": 70
+    },
+    {
+      "id": 201,
+      "product_id": 37,
+      "inventory_item_id": 20,
+      "quantity_used": 150
+    },
+    {
+      "id": 202,
+      "product_id": 37,
+      "inventory_item_id": 20,
+      "quantity_used": 70
+    },
+    {
+      "id": 203,
+      "product_id": 37,
+      "inventory_item_id": 42,
+      "quantity_used": 1
+    },
+    {
+      "id": 204,
+      "product_id": 38,
+      "inventory_item_id": 5,
+      "quantity_used": 1
+    },
+    {
+      "id": 205,
+      "product_id": 38,
+      "inventory_item_id": 22,
+      "quantity_used": 100
+    },
+    {
+      "id": 206,
+      "product_id": 38,
+      "inventory_item_id": 20,
+      "quantity_used": 220
+    },
+    {
+      "id": 207,
+      "product_id": 38,
+      "inventory_item_id": 20,
+      "quantity_used": 100
+    },
+    {
+      "id": 208,
+      "product_id": 38,
+      "inventory_item_id": 43,
+      "quantity_used": 1
+    },
+    {
+      "id": 209,
+      "product_id": 39,
+      "inventory_item_id": 3,
+      "quantity_used": 1
+    },
+    {
+      "id": 210,
+      "product_id": 39,
+      "inventory_item_id": 22,
+      "quantity_used": 40
+    },
+    {
+      "id": 211,
+      "product_id": 39,
+      "inventory_item_id": 20,
+      "quantity_used": 80
+    },
+    {
+      "id": 212,
+      "product_id": 39,
+      "inventory_item_id": 28,
+      "quantity_used": 60
+    },
+    {
+      "id": 213,
+      "product_id": 39,
+      "inventory_item_id": 41,
+      "quantity_used": 1
+    },
+    {
+      "id": 214,
+      "product_id": 40,
+      "inventory_item_id": 4,
+      "quantity_used": 1
+    },
+    {
+      "id": 215,
+      "product_id": 40,
+      "inventory_item_id": 22,
+      "quantity_used": 70
+    },
+    {
+      "id": 216,
+      "product_id": 40,
+      "inventory_item_id": 20,
+      "quantity_used": 150
+    },
+    {
+      "id": 217,
+      "product_id": 40,
+      "inventory_item_id": 28,
+      "quantity_used": 110
+    },
+    {
+      "id": 218,
+      "product_id": 40,
+      "inventory_item_id": 42,
+      "quantity_used": 1
+    },
+    {
+      "id": 219,
+      "product_id": 41,
+      "inventory_item_id": 5,
+      "quantity_used": 1
+    },
+    {
+      "id": 220,
+      "product_id": 41,
+      "inventory_item_id": 22,
+      "quantity_used": 100
+    },
+    {
+      "id": 221,
+      "product_id": 41,
+      "inventory_item_id": 20,
+      "quantity_used": 220
+    },
+    {
+      "id": 222,
+      "product_id": 41,
+      "inventory_item_id": 28,
+      "quantity_used": 160
+    },
+    {
+      "id": 223,
+      "product_id": 41,
+      "inventory_item_id": 43,
+      "quantity_used": 1
+    },
+    {
+      "id": 224,
+      "product_id": 42,
+      "inventory_item_id": 4,
+      "quantity_used": 1
+    },
+    {
+      "id": 225,
+      "product_id": 42,
+      "inventory_item_id": 22,
+      "quantity_used": 70
+    },
+    {
+      "id": 226,
+      "product_id": 42,
+      "inventory_item_id": 20,
+      "quantity_used": 150
+    },
+    {
+      "id": 227,
+      "product_id": 42,
+      "inventory_item_id": 23,
+      "quantity_used": 140
+    },
+    {
+      "id": 228,
+      "product_id": 42,
+      "inventory_item_id": 21,
+      "quantity_used": 2
+    },
+    {
+      "id": 229,
+      "product_id": 42,
+      "inventory_item_id": 26,
+      "quantity_used": 30
+    },
+    {
+      "id": 230,
+      "product_id": 42,
+      "inventory_item_id": 42,
+      "quantity_used": 1
+    },
+    {
+      "id": 231,
+      "product_id": 43,
+      "inventory_item_id": 5,
+      "quantity_used": 1
+    },
+    {
+      "id": 232,
+      "product_id": 43,
+      "inventory_item_id": 22,
+      "quantity_used": 100
+    },
+    {
+      "id": 233,
+      "product_id": 43,
+      "inventory_item_id": 20,
+      "quantity_used": 220
+    },
+    {
+      "id": 234,
+      "product_id": 43,
+      "inventory_item_id": 23,
+      "quantity_used": 180
+    },
+    {
+      "id": 235,
+      "product_id": 43,
+      "inventory_item_id": 21,
+      "quantity_used": 3
+    },
+    {
+      "id": 236,
+      "product_id": 43,
+      "inventory_item_id": 26,
+      "quantity_used": 45
+    },
+    {
+      "id": 237,
+      "product_id": 43,
+      "inventory_item_id": 43,
+      "quantity_used": 1
+    },
+    {
+      "id": 238,
+      "product_id": 44,
+      "inventory_item_id": 13,
+      "quantity_used": 1
+    },
+    {
+      "id": 239,
+      "product_id": 44,
+      "inventory_item_id": 40,
+      "quantity_used": 1
+    },
+    {
+      "id": 240,
+      "product_id": 45,
+      "inventory_item_id": 13,
+      "quantity_used": 2
+    },
+    {
+      "id": 241,
+      "product_id": 45,
+      "inventory_item_id": 29,
+      "quantity_used": 120
+    },
+    {
+      "id": 242,
+      "product_id": 45,
+      "inventory_item_id": 44,
+      "quantity_used": 1
+    },
+    {
+      "id": 243,
+      "product_id": 45,
+      "inventory_item_id": 33,
+      "quantity_used": 1
+    },
+    {
+      "id": 244,
+      "product_id": 46,
+      "inventory_item_id": 13,
+      "quantity_used": 9
+    },
+    {
+      "id": 245,
+      "product_id": 46,
+      "inventory_item_id": 45,
+      "quantity_used": 1
+    },
+    {
+      "id": 246,
+      "product_id": 47,
+      "inventory_item_id": 14,
+      "quantity_used": 6
+    },
+    {
+      "id": 247,
+      "product_id": 47,
+      "inventory_item_id": 30,
+      "quantity_used": 20
+    },
+    {
+      "id": 248,
+      "product_id": 47,
+      "inventory_item_id": 44,
+      "quantity_used": 1
+    },
+    {
+      "id": 249,
+      "product_id": 48,
+      "inventory_item_id": 14,
+      "quantity_used": 9
+    },
+    {
+      "id": 250,
+      "product_id": 48,
+      "inventory_item_id": 30,
+      "quantity_used": 30
+    },
+    {
+      "id": 251,
+      "product_id": 48,
+      "inventory_item_id": 44,
+      "quantity_used": 1
+    },
+    {
+      "id": 252,
+      "product_id": 49,
+      "inventory_item_id": 15,
+      "quantity_used": 6
+    },
+    {
+      "id": 253,
+      "product_id": 49,
+      "inventory_item_id": 30,
+      "quantity_used": 20
+    },
+    {
+      "id": 254,
+      "product_id": 49,
+      "inventory_item_id": 44,
+      "quantity_used": 1
+    },
+    {
+      "id": 255,
+      "product_id": 50,
+      "inventory_item_id": 15,
+      "quantity_used": 12
+    },
+    {
+      "id": 256,
+      "product_id": 50,
+      "inventory_item_id": 30,
+      "quantity_used": 40
+    },
+    {
+      "id": 257,
+      "product_id": 50,
+      "inventory_item_id": 45,
+      "quantity_used": 1
+    },
+    {
+      "id": 258,
+      "product_id": 51,
+      "inventory_item_id": 16,
+      "quantity_used": 10
+    },
+    {
+      "id": 259,
+      "product_id": 51,
+      "inventory_item_id": 30,
+      "quantity_used": 25
+    },
+    {
+      "id": 260,
+      "product_id": 51,
+      "inventory_item_id": 44,
+      "quantity_used": 1
+    },
+    {
+      "id": 261,
+      "product_id": 52,
+      "inventory_item_id": 16,
+      "quantity_used": 10
+    },
+    {
+      "id": 262,
+      "product_id": 52,
+      "inventory_item_id": 29,
+      "quantity_used": 120
+    },
+    {
+      "id": 263,
+      "product_id": 52,
+      "inventory_item_id": 44,
+      "quantity_used": 1
+    },
+    {
+      "id": 264,
+      "product_id": 52,
+      "inventory_item_id": 33,
+      "quantity_used": 1
+    },
+    {
+      "id": 265,
+      "product_id": 53,
+      "inventory_item_id": 17,
+      "quantity_used": 3
+    },
+    {
+      "id": 266,
+      "product_id": 53,
+      "inventory_item_id": 30,
+      "quantity_used": 25
+    },
+    {
+      "id": 267,
+      "product_id": 53,
+      "inventory_item_id": 44,
+      "quantity_used": 1
+    },
+    {
+      "id": 268,
+      "product_id": 54,
+      "inventory_item_id": 6,
+      "quantity_used": 1
+    },
+    {
+      "id": 269,
+      "product_id": 54,
+      "inventory_item_id": 18,
+      "quantity_used": 100
+    },
+    {
+      "id": 270,
+      "product_id": 54,
+      "inventory_item_id": 30,
+      "quantity_used": 25
+    },
+    {
+      "id": 271,
+      "product_id": 54,
+      "inventory_item_id": 40,
+      "quantity_used": 1
+    },
+    {
+      "id": 272,
+      "product_id": 55,
+      "inventory_item_id": 6,
+      "quantity_used": 1
+    },
+    {
+      "id": 273,
+      "product_id": 55,
+      "inventory_item_id": 18,
+      "quantity_used": 100
+    },
+    {
+      "id": 274,
+      "product_id": 55,
+      "inventory_item_id": 30,
+      "quantity_used": 25
+    },
+    {
+      "id": 275,
+      "product_id": 55,
+      "inventory_item_id": 29,
+      "quantity_used": 120
+    },
+    {
+      "id": 276,
+      "product_id": 55,
+      "inventory_item_id": 44,
+      "quantity_used": 1
+    },
+    {
+      "id": 277,
+      "product_id": 55,
+      "inventory_item_id": 33,
+      "quantity_used": 1
+    },
+    {
+      "id": 278,
+      "product_id": 56,
+      "inventory_item_id": 29,
+      "quantity_used": 150
+    },
+    {
+      "id": 279,
+      "product_id": 56,
+      "inventory_item_id": 44,
+      "quantity_used": 1
+    },
+    {
+      "id": 280,
+      "product_id": 57,
+      "inventory_item_id": 29,
+      "quantity_used": 250
+    },
+    {
+      "id": 281,
+      "product_id": 57,
+      "inventory_item_id": 44,
+      "quantity_used": 1
+    },
+    {
+      "id": 282,
+      "product_id": 58,
+      "inventory_item_id": 29,
+      "quantity_used": 250
+    },
+    {
+      "id": 283,
+      "product_id": 58,
+      "inventory_item_id": 30,
+      "quantity_used": 40
+    },
+    {
+      "id": 284,
+      "product_id": 58,
+      "inventory_item_id": 44,
+      "quantity_used": 1
+    },
+    {
+      "id": 285,
+      "product_id": 59,
+      "inventory_item_id": 32,
+      "quantity_used": 60
+    },
+    {
+      "id": 286,
+      "product_id": 60,
+      "inventory_item_id": 31,
+      "quantity_used": 60
+    },
+    {
+      "id": 287,
+      "product_id": 61,
+      "inventory_item_id": 30,
+      "quantity_used": 60
+    },
+    {
+      "id": 288,
+      "product_id": 62,
+      "inventory_item_id": 29,
+      "quantity_used": 180
+    },
+    {
+      "id": 289,
+      "product_id": 62,
+      "inventory_item_id": 18,
+      "quantity_used": 50
+    },
+    {
+      "id": 290,
+      "product_id": 62,
+      "inventory_item_id": 21,
+      "quantity_used": 1
+    },
+    {
+      "id": 291,
+      "product_id": 62,
+      "inventory_item_id": 30,
+      "quantity_used": 30
+    },
+    {
+      "id": 292,
+      "product_id": 62,
+      "inventory_item_id": 44,
+      "quantity_used": 1
+    },
+    {
+      "id": 293,
+      "product_id": 63,
+      "inventory_item_id": 29,
+      "quantity_used": 300
+    },
+    {
+      "id": 294,
+      "product_id": 63,
+      "inventory_item_id": 18,
+      "quantity_used": 90
+    },
+    {
+      "id": 295,
+      "product_id": 63,
+      "inventory_item_id": 21,
+      "quantity_used": 2
+    },
+    {
+      "id": 296,
+      "product_id": 63,
+      "inventory_item_id": 30,
+      "quantity_used": 50
+    },
+    {
+      "id": 297,
+      "product_id": 63,
+      "inventory_item_id": 44,
+      "quantity_used": 1
+    },
+    {
+      "id": 298,
+      "product_id": 64,
+      "inventory_item_id": 29,
+      "quantity_used": 450
+    },
+    {
+      "id": 299,
+      "product_id": 64,
+      "inventory_item_id": 18,
+      "quantity_used": 140
+    },
+    {
+      "id": 300,
+      "product_id": 64,
+      "inventory_item_id": 21,
+      "quantity_used": 3
+    },
+    {
+      "id": 301,
+      "product_id": 64,
+      "inventory_item_id": 30,
+      "quantity_used": 70
+    },
+    {
+      "id": 302,
+      "product_id": 64,
+      "inventory_item_id": 45,
+      "quantity_used": 1
+    },
+    {
+      "id": 303,
+      "product_id": 65,
+      "inventory_item_id": 7,
+      "quantity_used": 1
+    },
+    {
+      "id": 304,
+      "product_id": 65,
+      "inventory_item_id": 19,
+      "quantity_used": 120
+    },
+    {
+      "id": 305,
+      "product_id": 65,
+      "inventory_item_id": 31,
+      "quantity_used": 30
+    },
+    {
+      "id": 306,
+      "product_id": 65,
+      "inventory_item_id": 40,
+      "quantity_used": 1
+    },
+    {
+      "id": 307,
+      "product_id": 66,
+      "inventory_item_id": 7,
+      "quantity_used": 2
+    },
+    {
+      "id": 308,
+      "product_id": 66,
+      "inventory_item_id": 19,
+      "quantity_used": 280
+    },
+    {
+      "id": 309,
+      "product_id": 66,
+      "inventory_item_id": 31,
+      "quantity_used": 60
+    },
+    {
+      "id": 310,
+      "product_id": 66,
+      "inventory_item_id": 45,
+      "quantity_used": 1
+    },
+    {
+      "id": 311,
+      "product_id": 67,
+      "inventory_item_id": 13,
+      "quantity_used": 1
+    },
+    {
+      "id": 312,
+      "product_id": 67,
+      "inventory_item_id": 29,
+      "quantity_used": 100
+    },
+    {
+      "id": 313,
+      "product_id": 67,
+      "inventory_item_id": 44,
+      "quantity_used": 1
+    },
+    {
+      "id": 314,
+      "product_id": 67,
+      "inventory_item_id": 33,
+      "quantity_used": 1
+    },
+    {
+      "id": 315,
+      "product_id": 68,
+      "inventory_item_id": 14,
+      "quantity_used": 4
+    },
+    {
+      "id": 316,
+      "product_id": 68,
+      "inventory_item_id": 29,
+      "quantity_used": 100
+    },
+    {
+      "id": 317,
+      "product_id": 68,
+      "inventory_item_id": 44,
+      "quantity_used": 1
+    },
+    {
+      "id": 318,
+      "product_id": 68,
+      "inventory_item_id": 33,
+      "quantity_used": 1
+    },
+    {
+      "id": 319,
+      "product_id": 69,
+      "inventory_item_id": 12,
+      "quantity_used": 2
+    },
+    {
+      "id": 320,
+      "product_id": 69,
+      "inventory_item_id": 29,
+      "quantity_used": 100
+    },
+    {
+      "id": 321,
+      "product_id": 69,
+      "inventory_item_id": 44,
+      "quantity_used": 1
+    },
+    {
+      "id": 322,
+      "product_id": 69,
+      "inventory_item_id": 33,
+      "quantity_used": 1
+    },
+    {
+      "id": 323,
+      "product_id": 70,
+      "inventory_item_id": 8,
+      "quantity_used": 1
+    },
+    {
+      "id": 324,
+      "product_id": 70,
+      "inventory_item_id": 29,
+      "quantity_used": 100
+    },
+    {
+      "id": 325,
+      "product_id": 70,
+      "inventory_item_id": 44,
+      "quantity_used": 1
+    },
+    {
+      "id": 326,
+      "product_id": 70,
+      "inventory_item_id": 33,
+      "quantity_used": 1
+    },
+    {
+      "id": 327,
+      "product_id": 71,
+      "inventory_item_id": 11,
+      "quantity_used": 4
+    },
+    {
+      "id": 328,
+      "product_id": 71,
+      "inventory_item_id": 12,
+      "quantity_used": 6
+    },
+    {
+      "id": 329,
+      "product_id": 71,
+      "inventory_item_id": 29,
+      "quantity_used": 300
+    },
+    {
+      "id": 330,
+      "product_id": 71,
+      "inventory_item_id": 32,
+      "quantity_used": 100
+    },
+    {
+      "id": 331,
+      "product_id": 71,
+      "inventory_item_id": 37,
+      "quantity_used": 1
+    },
+    {
+      "id": 332,
+      "product_id": 71,
+      "inventory_item_id": 45,
+      "quantity_used": 1
+    },
+    {
+      "id": 333,
+      "product_id": 72,
+      "inventory_item_id": 13,
+      "quantity_used": 5
+    },
+    {
+      "id": 334,
+      "product_id": 72,
+      "inventory_item_id": 15,
+      "quantity_used": 6
+    },
+    {
+      "id": 335,
+      "product_id": 72,
+      "inventory_item_id": 29,
+      "quantity_used": 300
+    },
+    {
+      "id": 336,
+      "product_id": 72,
+      "inventory_item_id": 30,
+      "quantity_used": 100
+    },
+    {
+      "id": 337,
+      "product_id": 72,
+      "inventory_item_id": 37,
+      "quantity_used": 1
+    },
+    {
+      "id": 338,
+      "product_id": 72,
+      "inventory_item_id": 45,
+      "quantity_used": 1
+    },
+    {
+      "id": 339,
+      "product_id": 73,
+      "inventory_item_id": 11,
+      "quantity_used": 8
+    },
+    {
+      "id": 340,
+      "product_id": 73,
+      "inventory_item_id": 12,
+      "quantity_used": 10
+    },
+    {
+      "id": 341,
+      "product_id": 73,
+      "inventory_item_id": 32,
+      "quantity_used": 150
+    },
+    {
+      "id": 342,
+      "product_id": 73,
+      "inventory_item_id": 45,
+      "quantity_used": 1
+    },
+    {
+      "id": 343,
+      "product_id": 74,
+      "inventory_item_id": 33,
+      "quantity_used": 1
+    },
+    {
+      "id": 344,
+      "product_id": 75,
+      "inventory_item_id": 34,
+      "quantity_used": 1
+    },
+    {
+      "id": 345,
+      "product_id": 76,
+      "inventory_item_id": 35,
+      "quantity_used": 1
+    },
+    {
+      "id": 346,
+      "product_id": 77,
+      "inventory_item_id": 36,
+      "quantity_used": 1
+    },
+    {
+      "id": 347,
+      "product_id": 78,
+      "inventory_item_id": 37,
+      "quantity_used": 1
+    },
+    {
+      "id": 348,
+      "product_id": 79,
+      "inventory_item_id": 38,
+      "quantity_used": 1
+    },
+    {
+      "id": 349,
+      "product_id": 80,
+      "inventory_item_id": 39,
+      "quantity_used": 1
+    }
+  ],
   "sales": [
     {
       "date": "2026-01-05T06:26:26.482Z",
@@ -25,102 +3480,346 @@
       ]
     },
     {
-      "orderId": 1000,
-      "date": "2026-01-25T10:09:25.910Z",
-      "amount": 850,
+      "date": "2026-10-18T05:49:09.342Z",
+      "amount": null,
       "items": [
         {
-          "name": "Fish & Chips",
+          "name": "Jalapeno Burger",
           "qty": 1,
-          "price": 850,
-          "costPrice": 600,
+          "costPrice": 0,
+          "category": "burgers"
+        },
+        {
+          "name": "Finger Fish",
+          "qty": 1,
+          "costPrice": 0,
           "category": "fish"
         }
-      ]
+      ],
+      "customer": {
+        "phone": "03001234567",
+        "name": "Hamza Abbasi",
+        "address": "Main Upper Sathra, H# 42"
+      }
     },
     {
-      "orderId": 1001,
-      "date": "2026-01-25T10:27:51.751Z",
-      "amount": 800,
+      "date": "2026-10-18T05:49:46.442Z",
+      "amount": null,
       "items": [
         {
-          "name": "Chicken Burger",
+          "name": "Fried Prawns",
           "qty": 1,
-          "price": 350,
-          "costPrice": 250,
+          "costPrice": 0,
+          "category": "fish"
+        },
+        {
+          "name": "Big Bites",
+          "qty": 1,
+          "costPrice": 0,
           "category": "burgers"
         },
         {
-          "name": "Zinger Burger",
+          "name": "Tower Burger (Chicken)",
           "qty": 1,
-          "price": 450,
-          "costPrice": 300,
+          "costPrice": 0,
           "category": "burgers"
         }
-      ]
+      ],
+      "customer": {
+        "phone": "03459876543",
+        "name": "Dr. Ayesha Malik",
+        "address": "CMH Staff Colony, Block B"
+      }
     },
     {
-      "orderId": 1002,
-      "date": "2026-01-25T10:29:38.447Z",
-      "amount": 350,
+      "date": "2026-10-18T05:50:43.524Z",
+      "amount": null,
       "items": [
         {
-          "name": "Chicken Burger",
+          "name": "Fried Prawns",
           "qty": 1,
-          "price": 350,
-          "costPrice": 250,
-          "category": "burgers"
+          "costPrice": 0,
+          "category": "fish"
         }
-      ]
+      ],
+      "customer": {
+        "phone": "03459876543",
+        "name": "Dr. Ayesha Malik",
+        "address": "CMH Staff Colony, Block B"
+      }
     },
     {
-      "orderId": 1003,
-      "date": "2026-01-26T13:40:55.957Z",
-      "amount": 450,
+      "date": "2026-11-07T18:45:21.664Z",
+      "amount": 849,
       "items": [
         {
-          "name": "Zinger Burger",
+          "name": "Fish Burger (Combo)",
           "qty": 1,
-          "price": 450,
-          "costPrice": 300,
+          "price": 849,
+          "costPrice": 500,
           "category": "burgers"
         }
-      ]
+      ],
+      "paymentType": "cash",
+      "paymentStatus": "Paid"
     },
     {
-      "orderId": 1004,
-      "date": "2026-01-26T13:41:28.466Z",
-      "amount": 1800,
+      "date": "2026-11-07T18:46:22.813Z",
+      "amount": 849,
       "items": [
         {
-          "name": "Zinger Burger",
-          "qty": 4,
-          "price": 450,
-          "costPrice": 300,
+          "name": "Fish Burger (Combo)",
+          "qty": 1,
+          "price": 849,
+          "costPrice": 500,
           "category": "burgers"
         }
-      ]
+      ],
+      "paymentType": "cash",
+      "paymentStatus": "Paid"
     },
     {
-      "id": 1006,
-      "date": "2026-01-27T13:27:45.550Z",
-      "total": 1348,
+      "date": "2026-11-07T18:52:25.708Z",
+      "amount": 899,
       "items": [
         {
-          "id": 103,
-          "name": "Fire Cracker (Burger)",
-          "price": 549,
-          "qty": 1
+          "name": "Bazuka Burger (Combo)",
+          "qty": 1,
+          "price": 899,
+          "costPrice": 530,
+          "category": "burgers"
+        }
+      ],
+      "paymentType": "cash",
+      "paymentStatus": "Paid"
+    },
+    {
+      "date": "2026-11-07T18:52:49.104Z",
+      "amount": 849,
+      "items": [
+        {
+          "name": "Crispy Burger (Combo)",
+          "qty": 1,
+          "price": 849,
+          "costPrice": 500,
+          "category": "burgers"
+        }
+      ],
+      "paymentType": "cash",
+      "paymentStatus": "Paid"
+    },
+    {
+      "date": "2026-11-07T18:54:32.301Z",
+      "amount": 849,
+      "items": [
+        {
+          "name": "Fish Burger (Combo)",
+          "qty": 1,
+          "price": 849,
+          "costPrice": 500,
+          "category": "burgers"
+        }
+      ],
+      "paymentType": "cash",
+      "paymentStatus": "Paid"
+    },
+    {
+      "date": "2026-11-07T18:58:26.295Z",
+      "amount": 1418,
+      "items": [
+        {
+          "name": "Crispy Burger (Combo)",
+          "qty": 1,
+          "price": 849,
+          "costPrice": 500,
+          "category": "burgers"
         },
         {
-          "id": 110,
-          "name": "Jaw Breaker (Combo)",
-          "price": 799,
-          "qty": 1
+          "name": "Chicken Tikka Pizza (Small)",
+          "qty": 1,
+          "price": 569,
+          "costPrice": 340,
+          "category": "pizza"
         }
+      ],
+      "paymentType": "cash",
+      "paymentStatus": "Paid"
+    },
+    {
+      "date": "2026-11-07T19:03:46.117Z",
+      "amount": 899,
+      "items": [
+        {
+          "name": "Bazuka Burger (Combo)",
+          "qty": 1,
+          "price": 899,
+          "costPrice": 530,
+          "category": "burgers"
+        }
+      ],
+      "paymentType": "cash",
+      "paymentStatus": "Paid"
+    },
+    {
+      "date": "2026-11-07T19:04:43.061Z",
+      "amount": 849,
+      "items": [
+        {
+          "name": "Fish Burger (Combo)",
+          "qty": 1,
+          "price": 849,
+          "costPrice": 500,
+          "category": "burgers"
+        }
+      ],
+      "paymentType": "cash",
+      "paymentStatus": "Paid"
+    },
+    {
+      "date": "2026-11-15T19:42:25.476Z",
+      "amount": 2398,
+      "items": [
+        {
+          "name": "Behari Platter",
+          "qty": 1,
+          "price": 1199,
+          "costPrice": 393,
+          "category": "sides"
+        },
+        {
+          "name": "Loaded Fries (Medium)",
+          "qty": 1,
+          "price": 1199,
+          "costPrice": 248,
+          "category": "sides"
+        }
+      ],
+      "paymentType": "cod",
+      "paymentStatus": "Pending Collection"
+    },
+    {
+      "date": "2026-11-15T19:59:49.486Z",
+      "amount": 1679,
+      "items": [
+        {
+          "name": "Value Box - Burger Together",
+          "qty": 1,
+          "price": 1299,
+          "costPrice": 800,
+          "category": "deals"
+        }
+      ],
+      "paymentType": "cod",
+      "paymentStatus": "Pending Collection"
+    },
+    {
+      "date": "2026-11-15T20:05:32.716Z",
+      "amount": 1699,
+      "items": [
+        {
+          "name": "Value Box - Burger Together",
+          "qty": 1,
+          "price": 1299,
+          "costPrice": 800,
+          "category": "deals"
+        }
+      ],
+      "paymentType": "cod",
+      "paymentStatus": "Pending Collection"
+    },
+    {
+      "date": "2026-11-15T20:06:00.917Z",
+      "amount": 1299,
+      "items": [
+        {
+          "name": "Value Box - Burger Together",
+          "qty": 1,
+          "price": 1299,
+          "costPrice": 800,
+          "category": "deals"
+        }
+      ],
+      "paymentType": "cash",
+      "paymentStatus": "Paid",
+      "customer": {
+        "phone": "03001234567",
+        "name": "Hamza Abbasi",
+        "address": "Main Upper Sathra, H# 42"
+      }
+    },
+    {
+      "date": "2026-11-16T09:30:29.552Z",
+      "amount": 5048,
+      "items": [
+        {
+          "name": "Exclusive Deal 2 - Pizza Fries + 2 Drinks",
+          "qty": 1,
+          "price": 949,
+          "costPrice": 580,
+          "category": "deals"
+        },
+        {
+          "name": "Value Box - Fish Feast",
+          "qty": 1,
+          "price": 3499,
+          "costPrice": 2200,
+          "category": "deals"
+        }
+      ],
+      "paymentType": "cod",
+      "paymentStatus": "Pending Collection"
+    },
+    {
+      "date": "2026-12-20T06:13:33.696Z",
+      "amount": 599,
+      "items": [
+        {
+          "name": "Behari Roll with Dip",
+          "qty": 1,
+          "price": 599,
+          "costPrice": 164,
+          "category": "sides"
+        }
+      ],
+      "paymentType": "cash",
+      "paymentStatus": "Paid"
+    }
+  ],
+  "customers": [
+    {
+      "phone": "03001234567",
+      "name": "Hamza Abbasi",
+      "address": "Main Upper Sathra, H# 42",
+      "lastOrder": "2026-11-15T20:06:00.917Z"
+    },
+    {
+      "phone": "03459876543",
+      "name": "Dr. Ayesha Malik",
+      "address": "CMH Staff Colony, Block B",
+      "lastOrder": "2026-10-18T05:50:43.524Z"
+    }
+  ],
+  "expenses": {},
+  "custom_categories": [],
+  "custom_groups": [
+    {
+      "id": "custom-106",
+      "cat": "drinks",
+      "name": "Water 1.5 Liter",
+      "image": "assets/logo.png",
+      "items": [
+        106
+      ]
+    },
+    {
+      "id": "custom-107",
+      "cat": "drinks",
+      "name": "1.5",
+      "image": "assets/logo.png",
+      "items": [
+        107
       ]
     }
   ],
-  "categories": [],
-  "lastUpdated": 1769520465550
+  "timestamp": "2026-12-20T06:49:30.987Z"
 }

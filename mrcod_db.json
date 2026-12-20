@@ -1016,7 +1016,7 @@
     {
       "id": 3,
       "name": "Pizza Dough - Small (7 inch)",
-      "current_stock": 100,
+      "current_stock": 99,
       "unit_of_measure": "pcs",
       "min_stock_par": 25,
       "cost_per_unit": 50
@@ -1152,7 +1152,7 @@
     {
       "id": 20,
       "name": "Mozzarella Pizza Cheese",
-      "current_stock": 15000,
+      "current_stock": 14920,
       "unit_of_measure": "g",
       "min_stock_par": 3000,
       "cost_per_unit": 1.2
@@ -1168,7 +1168,7 @@
     {
       "id": 22,
       "name": "Pizza Sauce",
-      "current_stock": 10000,
+      "current_stock": 9960,
       "unit_of_measure": "g",
       "min_stock_par": 2000,
       "cost_per_unit": 0.4
@@ -1184,7 +1184,7 @@
     {
       "id": 24,
       "name": "Chicken Fajita Pizza Topping",
-      "current_stock": 8000,
+      "current_stock": 7940,
       "unit_of_measure": "g",
       "min_stock_par": 1500,
       "cost_per_unit": 1
@@ -1200,7 +1200,7 @@
     {
       "id": 26,
       "name": "Pizza Veggies (Onion/Capsicum/Olive)",
-      "current_stock": 8000,
+      "current_stock": 7980,
       "unit_of_measure": "g",
       "min_stock_par": 1500,
       "cost_per_unit": 0.3
@@ -1320,7 +1320,7 @@
     {
       "id": 41,
       "name": "Small Pizza Box (7 inch)",
-      "current_stock": 200,
+      "current_stock": 199,
       "unit_of_measure": "pcs",
       "min_stock_par": 40,
       "cost_per_unit": 18
@@ -3783,6 +3783,21 @@
       ],
       "paymentType": "cash",
       "paymentStatus": "Paid"
+    },
+    {
+      "date": "2026-12-20T06:49:59.825Z",
+      "amount": 569,
+      "items": [
+        {
+          "name": "Mexicana Sicilian Pizza (Small)",
+          "qty": 1,
+          "price": 569,
+          "costPrice": 246,
+          "category": "pizza"
+        }
+      ],
+      "paymentType": "cash",
+      "paymentStatus": "Paid"
     }
   ],
   "customers": [
@@ -3821,5 +3836,5 @@
       ]
     }
   ],
-  "timestamp": "2026-12-20T06:49:40.051Z"
+  "timestamp": "2026-12-20T06:50:20.908Z"
 }

@@ -549,7 +549,7 @@
     {
       "id": 2,
       "name": "FISH",
-      "current_stock": 1100,
+      "current_stock": 1920,
       "unit_of_measure": "g",
       "min_stock_par": 2000,
       "cost_per_unit": 3.5
@@ -557,7 +557,7 @@
     {
       "id": 3,
       "name": "Chicken Patti",
-      "current_stock": 2000,
+      "current_stock": 2002,
       "unit_of_measure": "g",
       "min_stock_par": 2000,
       "cost_per_unit": 134
@@ -573,7 +573,7 @@
     {
       "id": 5,
       "name": "LETTUCE",
-      "current_stock": 500,
+      "current_stock": 560,
       "unit_of_measure": "g",
       "min_stock_par": 500,
       "cost_per_unit": 1.5
@@ -605,7 +605,7 @@
     {
       "id": 9,
       "name": "MAIDA",
-      "current_stock": 958,
+      "current_stock": 1048,
       "unit_of_measure": "g",
       "min_stock_par": 1000,
       "cost_per_unit": 1.5
@@ -621,7 +621,7 @@
     {
       "id": 11,
       "name": "FISH BATTER",
-      "current_stock": 500,
+      "current_stock": 620,
       "unit_of_measure": "g",
       "min_stock_par": 300,
       "cost_per_unit": 3
@@ -877,7 +877,7 @@
     {
       "id": 50,
       "name": "BURGER SAUCE PINK",
-      "current_stock": 7985,
+      "current_stock": 8075,
       "unit_of_measure": "g",
       "min_stock_par": 500,
       "cost_per_unit": 1.2
@@ -885,7 +885,7 @@
     {
       "id": 51,
       "name": "OIL",
-      "current_stock": 9968,
+      "current_stock": 10368,
       "unit_of_measure": "g",
       "min_stock_par": 5000,
       "cost_per_unit": 1.3
@@ -893,7 +893,7 @@
     {
       "id": 52,
       "name": "MISCELLANEOUS",
-      "current_stock": -4,
+      "current_stock": 1,
       "unit_of_measure": "pcs",
       "min_stock_par": 1,
       "cost_per_unit": 30
@@ -925,7 +925,7 @@
     {
       "id": 67,
       "name": "BURGER BUB QP",
-      "current_stock": 16,
+      "current_stock": 22,
       "unit_of_measure": "pcs",
       "min_stock_par": 10,
       "cost_per_unit": 40
@@ -941,7 +941,7 @@
     {
       "id": 69,
       "name": "MAYO",
-      "current_stock": 1000,
+      "current_stock": 1030,
       "unit_of_measure": "g",
       "min_stock_par": 500,
       "cost_per_unit": 3
@@ -949,7 +949,7 @@
     {
       "id": 70,
       "name": "TARTAR SAUCE",
-      "current_stock": 1000,
+      "current_stock": 1060,
       "unit_of_measure": "g",
       "min_stock_par": 500,
       "cost_per_unit": 4
@@ -1223,500 +1223,6 @@
   ],
   "sales": [
     {
-      "date": "2026-01-05T06:26:26.482Z",
-      "amount": 1650,
-      "customer": {
-        "phone": "03001234567",
-        "name": "Hamza Abbasi",
-        "address": "Main Upper Sathra, H# 42"
-      },
-      "items": [
-        {
-          "name": "Fish & Chips",
-          "qty": 1,
-          "price": 850,
-          "costPrice": 600,
-          "category": "fish"
-        },
-        {
-          "name": "Coke",
-          "qty": 2,
-          "price": 80,
-          "costPrice": 50,
-          "category": "drinks"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-20T14:44:48.124Z",
-      "amount": 1278,
-      "items": [
-        {
-          "name": "Kids Meal 4 (1 Crispy Chicken + Fries + Drink)",
-          "qty": 2,
-          "price": 599,
-          "costPrice": 350,
-          "category": "deals"
-        },
-        {
-          "name": "Mineral Water (500ml)",
-          "qty": 1,
-          "price": 80,
-          "costPrice": 45,
-          "category": "drinks"
-        }
-      ],
-      "paymentType": "cash",
-      "paymentStatus": "Paid",
-      "customer": {
-        "phone": "03000333678",
-        "name": "Asan",
-        "address": "B-44, Upper chatter"
-      }
-    },
-    {
-      "date": "2026-10-20T14:55:26.275Z",
-      "amount": 2627,
-      "items": [
-        {
-          "name": "Mineral Water (500ml)",
-          "qty": 1,
-          "price": 80,
-          "costPrice": 45,
-          "category": "drinks"
-        },
-        {
-          "name": "Crispy Burger (Combo)",
-          "qty": 1,
-          "price": 849,
-          "costPrice": 500,
-          "category": "burgers"
-        },
-        {
-          "name": "Kraken Burger (Combo)",
-          "qty": 1,
-          "price": 1149,
-          "costPrice": 680,
-          "category": "burgers"
-        },
-        {
-          "name": "Zigzag Burger",
-          "qty": 1,
-          "price": 549,
-          "costPrice": 330,
-          "category": "burgers"
-        }
-      ],
-      "paymentType": "cash",
-      "paymentStatus": "Paid"
-    },
-    {
-      "date": "2026-10-20T15:09:09.540Z",
-      "amount": 2396,
-      "items": [
-        {
-          "name": "1 Piece Fish",
-          "qty": 4,
-          "price": 599,
-          "costPrice": 360,
-          "category": "fish"
-        }
-      ],
-      "paymentType": "cash",
-      "paymentStatus": "Paid"
-    },
-    {
-      "date": "2026-10-20T15:11:41.972Z",
-      "amount": 699,
-      "items": [
-        {
-          "name": "Chicken Fajita Pizza (Small)",
-          "qty": 1,
-          "price": 569,
-          "costPrice": 340,
-          "category": "pizza"
-        },
-        {
-          "name": "Coke (Can / 330ml)",
-          "qty": 1,
-          "price": 130,
-          "costPrice": 80,
-          "category": "drinks"
-        }
-      ],
-      "paymentType": "cash",
-      "paymentStatus": "Paid"
-    },
-    {
-      "date": "2026-10-20T15:13:50.903Z",
-      "amount": 1649,
-      "items": [
-        {
-          "name": "Chicken Tikka Pizza (Large)",
-          "qty": 1,
-          "price": 1649,
-          "costPrice": 990,
-          "category": "pizza"
-        }
-      ],
-      "paymentType": "cash",
-      "paymentStatus": "Paid"
-    },
-    {
-      "date": "2026-10-20T15:15:06.769Z",
-      "amount": 2007,
-      "items": [
-        {
-          "name": "6 Chicken Wings",
-          "qty": 1,
-          "price": 549,
-          "costPrice": 320,
-          "category": "chicken"
-        },
-        {
-          "name": "Fish Burger",
-          "qty": 2,
-          "price": 599,
-          "costPrice": 360,
-          "category": "burgers"
-        },
-        {
-          "name": "Coke (Can / 330ml)",
-          "qty": 2,
-          "price": 130,
-          "costPrice": 80,
-          "category": "drinks"
-        }
-      ],
-      "paymentType": "cash",
-      "paymentStatus": "Paid"
-    },
-    {
-      "date": "2026-10-23T17:58:18.729Z",
-      "amount": 649,
-      "items": [
-        {
-          "name": "Zigzag Burger",
-          "qty": 1,
-          "price": 649,
-          "costPrice": 330,
-          "category": "burgers"
-        }
-      ],
-      "paymentType": "cash",
-      "paymentStatus": "Paid"
-    },
-    {
-      "date": "2026-11-15T13:24:49.846Z",
-      "amount": 849,
-      "items": [
-        {
-          "name": "Crispy Burger (Combo)",
-          "qty": 1,
-          "price": 849,
-          "costPrice": 500,
-          "category": "burgers"
-        }
-      ],
-      "paymentType": "cod",
-      "paymentStatus": "Pending Collection"
-    },
-    {
-      "date": "2026-11-15T13:56:05.932Z",
-      "amount": 1999,
-      "items": [
-        {
-          "name": "Mexicana Sicilian Pizza (Large)",
-          "qty": 1,
-          "price": 1999,
-          "costPrice": 641,
-          "category": "pizza"
-        }
-      ],
-      "paymentType": "cash",
-      "paymentStatus": "Paid"
-    },
-    {
-      "date": "2026-11-15T14:00:48.127Z",
-      "amount": 1999,
-      "items": [
-        {
-          "name": "Mexicana Sicilian Pizza (Large)",
-          "qty": 1,
-          "price": 1999,
-          "costPrice": 641,
-          "category": "pizza"
-        }
-      ],
-      "paymentType": "cash",
-      "paymentStatus": "Paid"
-    },
-    {
-      "date": "2026-11-15T14:03:27.041Z",
-      "amount": 3008,
-      "items": [
-        {
-          "name": "Chicken Tikka Pizza (Medium)",
-          "qty": 1,
-          "price": 1350,
-          "costPrice": 433,
-          "category": "pizza"
-        },
-        {
-          "name": "Crispy Burger (Combo)",
-          "qty": 1,
-          "price": 849,
-          "costPrice": 500,
-          "category": "burgers"
-        },
-        {
-          "name": "Fish Burger",
-          "qty": 1,
-          "price": 599,
-          "costPrice": 370.5,
-          "category": "burgers"
-        },
-        {
-          "name": "Fanta (Can / 330ml)",
-          "qty": 1,
-          "price": 130,
-          "costPrice": 80,
-          "category": "drinks"
-        },
-        {
-          "name": "Mineral Water (500ml)",
-          "qty": 1,
-          "price": 80,
-          "costPrice": 45,
-          "category": "drinks"
-        }
-      ],
-      "paymentType": "cash",
-      "paymentStatus": "Paid"
-    },
-    {
-      "date": "2026-11-15T14:15:57.163Z",
-      "amount": 779,
-      "items": [
-        {
-          "name": "Finger Fish",
-          "qty": 1,
-          "price": 699,
-          "costPrice": 267,
-          "category": "fish"
-        },
-        {
-          "name": "Mineral Water (500ml)",
-          "qty": 1,
-          "price": 80,
-          "costPrice": 45,
-          "category": "drinks"
-        }
-      ],
-      "paymentType": "cash",
-      "paymentStatus": "Paid"
-    },
-    {
-      "date": "2026-11-16T12:30:16.287Z",
-      "amount": 699,
-      "items": [
-        {
-          "name": "Chicken Tikka Pizza (Small)",
-          "qty": 1,
-          "price": 699,
-          "costPrice": 322.28,
-          "category": "pizza"
-        }
-      ],
-      "paymentType": "cash",
-      "paymentStatus": "Paid"
-    },
-    {
-      "date": "2026-11-16T12:32:20.633Z",
-      "amount": 2449,
-      "items": [
-        {
-          "name": "3 Piece Fish",
-          "qty": 1,
-          "price": 1999,
-          "costPrice": 1066.5,
-          "category": "fish"
-        },
-        {
-          "name": "Coke (Can / 330ml)",
-          "qty": 1,
-          "price": 130,
-          "costPrice": 80,
-          "category": "drinks"
-        },
-        {
-          "name": "Mineral Water (500ml)",
-          "qty": 4,
-          "price": 80,
-          "costPrice": 45,
-          "category": "drinks"
-        }
-      ],
-      "paymentType": "cash",
-      "paymentStatus": "Paid"
-    },
-    {
-      "date": "2026-11-17T16:39:51.232Z",
-      "amount": 1398,
-      "items": [
-        {
-          "name": "Jalapeno Burger (Combo)",
-          "qty": 1,
-          "price": 849,
-          "costPrice": 90.6,
-          "category": "burgers"
-        },
-        {
-          "name": "Bazuka Burger",
-          "qty": 1,
-          "price": 549,
-          "costPrice": 330,
-          "category": "burgers"
-        }
-      ],
-      "paymentType": "cash",
-      "paymentStatus": "Paid"
-    },
-    {
-      "date": "2026-11-17T16:41:04.753Z",
-      "amount": 2347,
-      "items": [
-        {
-          "name": "Kraken Burger",
-          "qty": 1,
-          "price": 899,
-          "costPrice": 540,
-          "category": "burgers"
-        },
-        {
-          "name": "Jalapeno Burger (Combo)",
-          "qty": 1,
-          "price": 849,
-          "costPrice": 90.6,
-          "category": "burgers"
-        },
-        {
-          "name": "Fish Burger",
-          "qty": 1,
-          "price": 599,
-          "costPrice": 360,
-          "category": "burgers"
-        }
-      ],
-      "paymentType": "cod",
-      "paymentStatus": "Pending Collection"
-    },
-    {
-      "date": "2026-12-09T10:36:47.019Z",
-      "amount": 349,
-      "items": [
-        {
-          "name": "1 Chicken Piece",
-          "qty": 1,
-          "price": 349,
-          "costPrice": 200,
-          "category": "chicken"
-        }
-      ],
-      "paymentType": "cash",
-      "paymentStatus": "Paid"
-    },
-    {
-      "date": "2026-12-09T10:37:44.210Z",
-      "amount": 549,
-      "items": [
-        {
-          "name": "6 Chicken Wings",
-          "qty": 1,
-          "price": 549,
-          "costPrice": 320,
-          "category": "chicken"
-        }
-      ],
-      "paymentType": "cash",
-      "paymentStatus": "Paid"
-    },
-    {
-      "date": "2026-12-09T10:38:29.273Z",
-      "amount": 549,
-      "items": [
-        {
-          "name": "10 Crispy Chicken Bites",
-          "qty": 1,
-          "price": 549,
-          "costPrice": 320,
-          "category": "chicken"
-        }
-      ],
-      "paymentType": "cash",
-      "paymentStatus": "Paid"
-    },
-    {
-      "date": "2026-12-09T10:39:18.236Z",
-      "amount": 449,
-      "items": [
-        {
-          "name": "Chicken Shawarma",
-          "qty": 1,
-          "price": 449,
-          "costPrice": 260,
-          "category": "chicken"
-        }
-      ],
-      "paymentType": "cash",
-      "paymentStatus": "Paid"
-    },
-    {
-      "date": "2026-12-09T10:39:49.980Z",
-      "amount": 549,
-      "items": [
-        {
-          "name": "3 Chicken Strips",
-          "qty": 1,
-          "price": 549,
-          "costPrice": 320,
-          "category": "chicken"
-        }
-      ],
-      "paymentType": "cash",
-      "paymentStatus": "Paid"
-    },
-    {
-      "date": "2026-12-09T10:40:40.191Z",
-      "amount": 549,
-      "items": [
-        {
-          "name": "3 Chicken Strips",
-          "qty": 1,
-          "price": 549,
-          "costPrice": 320,
-          "category": "chicken"
-        }
-      ],
-      "paymentType": "cash",
-      "paymentStatus": "Paid"
-    },
-    {
-      "date": "2026-12-30T10:40:50.308Z",
-      "amount": 1350,
-      "items": [
-        {
-          "name": "MEDIUM  PIZZA",
-          "qty": 1,
-          "price": 1350,
-          "costPrice": 0,
-          "category": "pizza"
-        }
-      ],
-      "paymentType": "cash",
-      "paymentStatus": "Paid"
-    },
-    {
       "date": "2026-12-30T10:45:49.612Z",
       "amount": 3499,
       "items": [
@@ -1875,5 +1381,5 @@
       ]
     }
   ],
-  "timestamp": "2026-12-30T10:49:54.524Z"
+  "timestamp": "2026-12-30T10:53:16.438Z"
 }

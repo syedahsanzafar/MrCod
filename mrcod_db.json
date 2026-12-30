@@ -415,7 +415,7 @@
       "name": "Mineral Water (500ml)",
       "category": "drinks",
       "price": 80,
-      "costPrice": 45,
+      "costPrice": 100,
       "stock": 200,
       "image": "assets/menu/drink_water.jpg"
     },
@@ -953,6 +953,14 @@
       "unit_of_measure": "g",
       "min_stock_par": 500,
       "cost_per_unit": 4
+    },
+    {
+      "id": 71,
+      "name": "REGULAR WATER",
+      "current_stock": 50,
+      "unit_of_measure": "bottles",
+      "min_stock_par": 20,
+      "cost_per_unit": 60
     }
   ],
   "recipes": [
@@ -1219,6 +1227,12 @@
       "product_id": 13,
       "inventory_item_id": 52,
       "quantity_used": 1
+    },
+    {
+      "id": 82,
+      "product_id": 77,
+      "inventory_item_id": 53,
+      "quantity_used": 1
     }
   ],
   "sales": [
@@ -1433,5 +1447,5 @@
       ]
     }
   ],
-  "timestamp": "2026-12-30T16:07:04.752Z"
+  "timestamp": "2026-12-30T17:18:48.256Z"
 }

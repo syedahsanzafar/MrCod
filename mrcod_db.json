@@ -22,7 +22,7 @@
       "id": 13,
       "name": "1 Piece Fish",
       "category": "fish",
-      "price": 650,
+      "price": 599,
       "costPrice": 550,
       "stock": 50,
       "image": "assets/menu/fish_1pc.jpg"
@@ -1167,36 +1167,6 @@
       "quantity_used": 1
     },
     {
-      "id": 68,
-      "product_id": 13,
-      "inventory_item_id": 2,
-      "quantity_used": 100
-    },
-    {
-      "id": 69,
-      "product_id": 13,
-      "inventory_item_id": 51,
-      "quantity_used": 50
-    },
-    {
-      "id": 70,
-      "product_id": 13,
-      "inventory_item_id": 11,
-      "quantity_used": 30
-    },
-    {
-      "id": 71,
-      "product_id": 13,
-      "inventory_item_id": 9,
-      "quantity_used": 10
-    },
-    {
-      "id": 72,
-      "product_id": 13,
-      "inventory_item_id": 52,
-      "quantity_used": 1
-    },
-    {
       "id": 73,
       "product_id": 16,
       "inventory_item_id": 2,
@@ -1217,6 +1187,36 @@
     {
       "id": 76,
       "product_id": 16,
+      "inventory_item_id": 52,
+      "quantity_used": 1
+    },
+    {
+      "id": 77,
+      "product_id": 13,
+      "inventory_item_id": 2,
+      "quantity_used": 100
+    },
+    {
+      "id": 78,
+      "product_id": 13,
+      "inventory_item_id": 51,
+      "quantity_used": 50
+    },
+    {
+      "id": 79,
+      "product_id": 13,
+      "inventory_item_id": 11,
+      "quantity_used": 30
+    },
+    {
+      "id": 80,
+      "product_id": 13,
+      "inventory_item_id": 9,
+      "quantity_used": 10
+    },
+    {
+      "id": 81,
+      "product_id": 13,
       "inventory_item_id": 52,
       "quantity_used": 1
     }
@@ -1254,6 +1254,21 @@
           "price": 130,
           "costPrice": 0,
           "category": "drinks"
+        }
+      ],
+      "paymentType": "cash",
+      "paymentStatus": "Paid"
+    },
+    {
+      "date": "2026-12-30T14:47:07.118Z",
+      "amount": 1300,
+      "items": [
+        {
+          "name": "SMALL PIZZA",
+          "qty": 2,
+          "price": 650,
+          "costPrice": 0,
+          "category": "pizza"
         }
       ],
       "paymentType": "cash",
@@ -1403,5 +1418,5 @@
       ]
     }
   ],
-  "timestamp": "2026-12-30T14:44:34.849Z"
+  "timestamp": "2026-12-30T16:06:14.557Z"
 }

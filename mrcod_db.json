@@ -557,7 +557,7 @@
     {
       "id": 3,
       "name": "Chicken Patti",
-      "current_stock": 2002,
+      "current_stock": 2000,
       "unit_of_measure": "g",
       "min_stock_par": 2000,
       "cost_per_unit": 134
@@ -573,7 +573,7 @@
     {
       "id": 5,
       "name": "LETTUCE",
-      "current_stock": 560,
+      "current_stock": 540,
       "unit_of_measure": "g",
       "min_stock_par": 500,
       "cost_per_unit": 1.5
@@ -605,7 +605,7 @@
     {
       "id": 9,
       "name": "MAIDA",
-      "current_stock": 1048,
+      "current_stock": 1028,
       "unit_of_measure": "g",
       "min_stock_par": 1000,
       "cost_per_unit": 1.5
@@ -877,7 +877,7 @@
     {
       "id": 50,
       "name": "BURGER SAUCE PINK",
-      "current_stock": 8075,
+      "current_stock": 8045,
       "unit_of_measure": "g",
       "min_stock_par": 500,
       "cost_per_unit": 1.2
@@ -885,7 +885,7 @@
     {
       "id": 51,
       "name": "OIL",
-      "current_stock": 10368,
+      "current_stock": 10318,
       "unit_of_measure": "g",
       "min_stock_par": 5000,
       "cost_per_unit": 1.3
@@ -925,7 +925,7 @@
     {
       "id": 67,
       "name": "BURGER BUB QP",
-      "current_stock": 22,
+      "current_stock": 20,
       "unit_of_measure": "pcs",
       "min_stock_par": 10,
       "cost_per_unit": 40
@@ -941,7 +941,7 @@
     {
       "id": 69,
       "name": "MAYO",
-      "current_stock": 1030,
+      "current_stock": 1000,
       "unit_of_measure": "g",
       "min_stock_par": 500,
       "cost_per_unit": 3
@@ -1236,6 +1236,28 @@
       ],
       "paymentType": "cash",
       "paymentStatus": "Paid"
+    },
+    {
+      "date": "2026-12-30T11:27:25.611Z",
+      "amount": 1358,
+      "items": [
+        {
+          "name": "Zigzag Burger",
+          "qty": 2,
+          "price": 549,
+          "costPrice": 299.5,
+          "category": "burgers"
+        },
+        {
+          "name": "REGULR",
+          "qty": 2,
+          "price": 130,
+          "costPrice": 0,
+          "category": "drinks"
+        }
+      ],
+      "paymentType": "cash",
+      "paymentStatus": "Paid"
     }
   ],
   "customers": [
@@ -1381,5 +1403,5 @@
       ]
     }
   ],
-  "timestamp": "2026-12-30T10:53:25.821Z"
+  "timestamp": "2026-12-30T11:28:01.083Z"
 }

@@ -1317,6 +1317,21 @@
       ],
       "paymentType": "cash",
       "paymentStatus": "Paid"
+    },
+    {
+      "date": "2026-12-31T09:33:58.906Z",
+      "amount": 1199,
+      "items": [
+        {
+          "name": "EXCLUSIVE STUDENT DEAL 2",
+          "qty": 1,
+          "price": 1199,
+          "costPrice": 0,
+          "category": "burgers"
+        }
+      ],
+      "paymentType": "cash",
+      "paymentStatus": "Paid"
     }
   ],
   "customers": [
@@ -1462,5 +1477,5 @@
       ]
     }
   ],
-  "timestamp": "2026-12-31T09:08:49.285Z"
+  "timestamp": "2026-12-31T09:34:20.266Z"
 }

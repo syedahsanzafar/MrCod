@@ -1294,6 +1294,21 @@
       ],
       "paymentType": "cash",
       "paymentStatus": "Paid"
+    },
+    {
+      "date": "2026-12-31T13:09:20.948Z",
+      "amount": 1398,
+      "items": [
+        {
+          "name": "Regular Deal 6 - Jalapeno Zigzag + Fries + Drink",
+          "qty": 2,
+          "price": 699,
+          "costPrice": 420,
+          "category": "deals"
+        }
+      ],
+      "paymentType": "cash",
+      "paymentStatus": "Paid"
     }
   ],
   "customers": [
@@ -1439,5 +1454,5 @@
       ]
     }
   ],
-  "timestamp": "2026-12-31T11:51:43.792Z"
+  "timestamp": "2026-12-31T13:09:46.027Z"
 }

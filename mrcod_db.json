@@ -1332,6 +1332,35 @@
       ],
       "paymentType": "cash",
       "paymentStatus": "Paid"
+    },
+    {
+      "date": "2026-12-31T11:35:09.548Z",
+      "amount": 2796,
+      "items": [
+        {
+          "name": "Kids Meal 2 - Chicken Piece + Fries + Drink",
+          "qty": 1,
+          "price": 599,
+          "costPrice": 350,
+          "category": "deals"
+        },
+        {
+          "name": "Regular Deal 4 - Fish Zigzag + Fries + Drink",
+          "qty": 1,
+          "price": 799,
+          "costPrice": 490,
+          "category": "deals"
+        },
+        {
+          "name": "Regular Deal 5 - Chicken Zigzag + Fries + Drink",
+          "qty": 2,
+          "price": 699,
+          "costPrice": 420,
+          "category": "deals"
+        }
+      ],
+      "paymentType": "cash",
+      "paymentStatus": "Paid"
     }
   ],
   "customers": [
@@ -1353,9 +1382,9 @@
     }
   ],
   "expenses": {
-    "rent": 12000,
-    "salaries": 81000,
-    "misc": 90000
+    "rent": 0,
+    "salaries": 60000,
+    "misc": 55000
   },
   "custom_categories": [],
   "custom_groups": [
@@ -1477,5 +1506,5 @@
       ]
     }
   ],
-  "timestamp": "2026-12-31T09:34:20.266Z"
+  "timestamp": "2026-12-31T11:49:47.791Z"
 }

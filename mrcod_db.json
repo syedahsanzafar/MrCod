@@ -1302,6 +1302,21 @@
       ],
       "paymentType": "cash",
       "paymentStatus": "Paid"
+    },
+    {
+      "date": "2026-12-31T08:40:43.461Z",
+      "amount": 650,
+      "items": [
+        {
+          "name": "SMALL PIZZA",
+          "qty": 1,
+          "price": 650,
+          "costPrice": 0,
+          "category": "pizza"
+        }
+      ],
+      "paymentType": "cash",
+      "paymentStatus": "Paid"
     }
   ],
   "customers": [
@@ -1447,5 +1462,5 @@
       ]
     }
   ],
-  "timestamp": "2026-12-30T17:18:48.256Z"
+  "timestamp": "2026-12-31T09:08:49.285Z"
 }

@@ -557,7 +557,7 @@
     {
       "id": 3,
       "name": "Chicken Patti",
-      "current_stock": 2002,
+      "current_stock": 2001,
       "unit_of_measure": "g",
       "min_stock_par": 2000,
       "cost_per_unit": 134
@@ -565,7 +565,7 @@
     {
       "id": 4,
       "name": "FRIES",
-      "current_stock": 1840,
+      "current_stock": 1740,
       "unit_of_measure": "g",
       "min_stock_par": 2000,
       "cost_per_unit": 0.7
@@ -573,7 +573,7 @@
     {
       "id": 5,
       "name": "LETTUCE",
-      "current_stock": 560,
+      "current_stock": 550,
       "unit_of_measure": "g",
       "min_stock_par": 500,
       "cost_per_unit": 1.5
@@ -605,7 +605,7 @@
     {
       "id": 9,
       "name": "MAIDA",
-      "current_stock": 1028,
+      "current_stock": 1018,
       "unit_of_measure": "g",
       "min_stock_par": 1000,
       "cost_per_unit": 1.5
@@ -877,7 +877,7 @@
     {
       "id": 50,
       "name": "BURGER SAUCE PINK",
-      "current_stock": 8075,
+      "current_stock": 8060,
       "unit_of_measure": "g",
       "min_stock_par": 500,
       "cost_per_unit": 1.2
@@ -885,7 +885,7 @@
     {
       "id": 51,
       "name": "OIL",
-      "current_stock": 10318,
+      "current_stock": 10268,
       "unit_of_measure": "g",
       "min_stock_par": 5000,
       "cost_per_unit": 1.3
@@ -893,7 +893,7 @@
     {
       "id": 52,
       "name": "MISCELLANEOUS",
-      "current_stock": 100,
+      "current_stock": 99,
       "unit_of_measure": "pcs",
       "min_stock_par": 1,
       "cost_per_unit": 30
@@ -901,7 +901,7 @@
     {
       "id": 53,
       "name": "REGULAR DRINK",
-      "current_stock": 101,
+      "current_stock": 99,
       "unit_of_measure": "pcs",
       "min_stock_par": 10,
       "cost_per_unit": 100
@@ -925,7 +925,7 @@
     {
       "id": 67,
       "name": "BURGER BUB QP",
-      "current_stock": 22,
+      "current_stock": 21,
       "unit_of_measure": "pcs",
       "min_stock_par": 10,
       "cost_per_unit": 40
@@ -1339,6 +1339,35 @@
       ],
       "paymentType": "cash",
       "paymentStatus": "Paid"
+    },
+    {
+      "date": "2027-01-01T12:16:11.282Z",
+      "amount": 1378,
+      "items": [
+        {
+          "name": "Budget Deal 2 - Chicken Bites + Drink",
+          "qty": 1,
+          "price": 599,
+          "costPrice": 350,
+          "category": "deals"
+        },
+        {
+          "name": "Kids Meal 1 - Zigzag Burger + Fries + Drink",
+          "qty": 1,
+          "price": 699,
+          "costPrice": 487,
+          "category": "deals"
+        },
+        {
+          "name": "Mineral Water (500ml)",
+          "qty": 1,
+          "price": 80,
+          "costPrice": 100,
+          "category": "drinks"
+        }
+      ],
+      "paymentType": "cash",
+      "paymentStatus": "Paid"
     }
   ],
   "customers": [
@@ -1484,5 +1513,5 @@
       ]
     }
   ],
-  "timestamp": "2027-01-01T11:25:06.369Z"
+  "timestamp": "2027-01-01T12:16:32.524Z"
 }

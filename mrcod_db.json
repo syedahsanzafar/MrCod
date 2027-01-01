@@ -565,7 +565,7 @@
     {
       "id": 4,
       "name": "FRIES",
-      "current_stock": 1740,
+      "current_stock": 1840,
       "unit_of_measure": "g",
       "min_stock_par": 2000,
       "cost_per_unit": 0.7
@@ -893,7 +893,7 @@
     {
       "id": 52,
       "name": "MISCELLANEOUS",
-      "current_stock": 0,
+      "current_stock": 100,
       "unit_of_measure": "pcs",
       "min_stock_par": 1,
       "cost_per_unit": 30
@@ -901,7 +901,7 @@
     {
       "id": 53,
       "name": "REGULAR DRINK",
-      "current_stock": 1,
+      "current_stock": 101,
       "unit_of_measure": "pcs",
       "min_stock_par": 10,
       "cost_per_unit": 100
@@ -1484,5 +1484,5 @@
       ]
     }
   ],
-  "timestamp": "2027-01-01T07:37:12.151Z"
+  "timestamp": "2027-01-01T11:25:06.369Z"
 }

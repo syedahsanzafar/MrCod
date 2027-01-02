@@ -254,8 +254,8 @@
       "id": 90,
       "name": "Regular Deal 2 - Fish N Chips (2pc)",
       "category": "deals",
-      "price": 1099,
-      "costPrice": 680,
+      "price": 1499,
+      "costPrice": 0,
       "stock": 50,
       "image": "assets/menu/fish_meal.jpg",
       "description": "2 Fish Fillet, 1 Regular Fries, 1 Regular Drink, 1 Tartar Sauce"
@@ -1594,5 +1594,5 @@
       ]
     }
   ],
-  "timestamp": "2027-01-02T10:58:18.303Z"
+  "timestamp": "2027-01-02T11:36:44.033Z"
 }
